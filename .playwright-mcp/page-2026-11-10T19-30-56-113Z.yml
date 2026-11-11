@@ -1,0 +1,14 @@
+- main [ref=f1e2]:
+  - generic [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - heading "Controle Financeiro" [level=1] [ref=f1e5]
+      - paragraph [ref=f1e6]: Entre com seu e-mail e senha.
+    - generic [ref=f1e8]:
+      - generic [ref=f1e9]:
+        - generic [ref=f1e10]: E-mail
+        - textbox "E-mail" [ref=f1e11]:
+          - /placeholder: seu@email.com
+      - generic [ref=f1e12]:
+        - generic [ref=f1e13]: Senha
+        - textbox "Senha" [ref=f1e14]
+      - button "Entrar" [ref=f1e15]

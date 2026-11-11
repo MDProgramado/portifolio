@@ -1,0 +1,69 @@
+controle_gastos- ~ TypeScript ~ st1 ~ fk0 ~ kb825 ~ pub ~ own ~ https://controle-gastos-three-blond.vercel.app ~ - ~ 2026-11-10
+obraflow ~ Java ~ st1 ~ fk0 ~ kb1990 ~ pub ~ own ~ https://obraflow-xi-liard.vercel.app ~ - ~ 2026-11-06
+obraflow-case ~ - ~ st0 ~ fk0 ~ kb1944 ~ pub ~ FORK ~ obraflow.io ~ obraflow Spring boot com Next.js ~ 2026-10-30
+pizzaria_app ~ PLpgSQL ~ st0 ~ fk0 ~ kb175 ~ pub ~ own ~ https://pizzaria-app-lime.vercel.app ~ - ~ 2026-03-04
+cardapio_web ~ TypeScript ~ st0 ~ fk0 ~ kb664 ~ pub ~ own ~ https://cardapio-web-six.vercel.app ~ - ~ 2026-02-25
+pokedex ~ TypeScript ~ st0 ~ fk0 ~ kb916 ~ pub ~ own ~ https://pokedex-orcin-nine-29.vercel.app ~ - ~ 2026-01-14
+portifolio ~ JavaScript ~ st1 ~ fk0 ~ kb30473 ~ pub ~ own ~ https://praticando-html-css-cyan.vercel.app ~ - ~ 2025-12-24
+testflow-app ~ TypeScript ~ st1 ~ fk0 ~ kb8523 ~ pub ~ own ~ https://testflow-app-mu.vercel.app ~ - ~ 2025-09-09
+pizzaria-server ~ Java ~ st1 ~ fk0 ~ kb64 ~ pub ~ own ~ - ~ - ~ 2026-10-29
+agente_ia_whatsapp ~ TypeScript ~ st1 ~ fk0 ~ kb681 ~ pub ~ own ~ - ~ - ~ 2026-10-01
+wpp_conversa_agente_ia ~ TypeScript ~ st1 ~ fk0 ~ kb685 ~ pub ~ own ~ - ~ - ~ 2026-10-01
+automacao_certificado ~ Python ~ st1 ~ fk0 ~ kb4211 ~ pub ~ own ~ - ~ - ~ 2026-10-01
+MDProgramado ~ - ~ st1 ~ fk0 ~ kb42 ~ pub ~ own ~ - ~ - ~ 2026-09-24
+clima_OphenWeather_API ~ CSS ~ st0 ~ fk0 ~ kb3 ~ pub ~ own ~ https://calculadora-imc-2wta.vercel.app ~ - ~ 2025-12-27
+blog_api ~ JavaScript ~ st0 ~ fk0 ~ kb10 ~ pub ~ own ~ https://blog-api-silk-beta.vercel.app ~ - ~ 2025-12-27
+to_do_list ~ JavaScript ~ st0 ~ fk0 ~ kb40 ~ pub ~ own ~ https://blog-api-jt61.vercel.app ~ - ~ 2025-12-27
+calculadoraIMC ~ CSS ~ st0 ~ fk0 ~ kb6 ~ pub ~ own ~ https://calculadora-imc-one-lilac.vercel.app ~ - ~ 2025-12-24
+Oak-Tecnologia ~ CSS ~ st0 ~ fk0 ~ kb6 ~ pub ~ own ~ https://oak-tecnologia-flax.vercel.app ~ - ~ 2025-07-11
+alura-javascript ~ CSS ~ st0 ~ fk0 ~ kb965 ~ pub ~ own ~ https://alura-javascript-tawny.vercel.app ~ - ~ 2025-04-27
+formacao-typescript-projeto-curso-02 ~ TypeScript ~ st0 ~ fk0 ~ kb60 ~ pub ~ FORK ~ https://projeto-angular-62qm.vercel.app ~ - ~ 2025-04-18
+desafio-javascript ~ TypeScript ~ st0 ~ fk0 ~ kb1373 ~ pub ~ own ~ https://desafio-javascript-ruddy.vercel.app ~ - ~ 2025-04-17
+teste ~ JavaScript ~ st0 ~ fk0 ~ kb47 ~ pub ~ own ~ https://teste-three-sigma.vercel.app ~ - ~ 2025-04-17
+desafio_html_css ~ CSS ~ st0 ~ fk0 ~ kb297 ~ pub ~ own ~ https://desafio-html-css-gamma.vercel.app ~ - ~ 2025-03-18
+Jogo-do-Numero-Secreto ~ HTML ~ st0 ~ fk0 ~ kb1960 ~ pub ~ own ~ https://jogo-phi-azure-22.vercel.app ~ - ~ 2025-02-13
+dscatalog_dev_superior ~ Java ~ st0 ~ fk0 ~ kb9 ~ pub ~ own ~ - ~ - ~ 2026-10-28
+agenda_escolar ~ Java ~ st0 ~ fk0 ~ kb24 ~ pub ~ own ~ - ~ - ~ 2026-10-17
+mvc_dao_user ~ Java ~ st0 ~ fk0 ~ kb83 ~ pub ~ own ~ - ~ - ~ 2026-09-29
+api_spring_produtos ~ Java ~ st0 ~ fk0 ~ kb11 ~ pub ~ own ~ - ~ - ~ 2026-09-26
+api_spring_user ~ Java ~ st0 ~ fk0 ~ kb11 ~ pub ~ own ~ - ~ - ~ 2026-09-26
+automacao_relatorio_fotografico_execel_pptx ~ - ~ st0 ~ fk0 ~ kb0 ~ pub ~ own ~ - ~ - ~ 2026-09-24
+mvc_system_helpdesk ~ Java ~ st0 ~ fk0 ~ kb3 ~ pub ~ own ~ - ~ - ~ 2026-09-19
+radar_ev ~ Python ~ st0 ~ fk0 ~ kb379 ~ pub ~ own ~ - ~ - ~ 2026-09-18
+atividades-senai-java ~ Java ~ st0 ~ fk0 ~ kb2 ~ pub ~ own ~ - ~ - ~ 2026-08-22
+pizzaria-db ~ Java ~ st0 ~ fk0 ~ kb3 ~ pub ~ own ~ - ~ - ~ 2026-08-22
+vidracari ~ - ~ st0 ~ fk0 ~ kb0 ~ pub ~ own ~ - ~ - ~ 2026-08-07
+ai-job-search ~ - ~ st0 ~ fk0 ~ kb3154 ~ pub ~ FORK ~ - ~ The job search that runs on your machine. AI job application framework ~ 2026-07-22
+estrutura_de_dados_java ~ Java ~ st0 ~ fk0 ~ kb34 ~ pub ~ own ~ - ~ - ~ 2026-02-05
+estudos_java ~ Java ~ st0 ~ fk0 ~ kb66 ~ pub ~ own ~ - ~ estudos e exercício de java ~ 2026-02-05
+dom ~ HTML ~ st0 ~ fk0 ~ kb322 ~ pub ~ own ~ - ~ - ~ 2025-12-15
+lista_de_exercicios_TITAN ~ JavaScript ~ st0 ~ fk0 ~ kb6 ~ pub ~ own ~ - ~ - ~ 2025-12-09
+prova_logica ~ - ~ st0 ~ fk0 ~ kb0 ~ pub ~ own ~ - ~ - ~ 2025-10-25
+exercicio-revisao-senai ~ Java ~ st0 ~ fk0 ~ kb7 ~ pub ~ own ~ - ~ - ~ 2025-10-20
+simulation-ATM ~ - ~ st0 ~ fk0 ~ kb2 ~ pub ~ own ~ - ~ - ~ 2025-09-30
+atm_simulation_java ~ - ~ st0 ~ fk0 ~ kb0 ~ pub ~ own ~ - ~ - ~ 2025-09-30
+studentAttendanceGradesSystem ~ Java ~ st0 ~ fk0 ~ kb3 ~ pub ~ own ~ - ~ sistema de gestão de presença e notas de alunos ~ 2025-09-01
+-student-attendance-and-grade-management-system ~ - ~ st0 ~ fk0 ~ kb0 ~ pub ~ own ~ - ~ sistema de gestão de presença e nota de aluno ~ 2025-08-30
+userRegistration ~ Java ~ st0 ~ fk0 ~ kb6 ~ pub ~ own ~ - ~ Registro de Usuário em java ~ 2025-08-27
+CalculadoraJava ~ Java ~ st0 ~ fk0 ~ kb4 ~ pub ~ own ~ - ~ Calculadora simples em java  ~ 2025-08-27
+relatorio_app ~ Python ~ st0 ~ fk0 ~ kb1017 ~ pub ~ own ~ - ~ - ~ 2025-07-07
+AutomacaoPPT ~ HTML ~ st0 ~ fk0 ~ kb166715 ~ pub ~ own ~ - ~ - ~ 2025-07-04
+backendd ~ JavaScript ~ st0 ~ fk0 ~ kb1562 ~ pub ~ own ~ - ~ - ~ 2025-06-12
+backend ~ JavaScript ~ st0 ~ fk0 ~ kb1565 ~ pub ~ own ~ - ~ - ~ 2025-05-22
+backend001 ~ JavaScript ~ st0 ~ fk0 ~ kb1554 ~ pub ~ own ~ - ~ - ~ 2025-05-20
+backend-taskflow ~ - ~ st0 ~ fk0 ~ kb0 ~ pub ~ own ~ - ~ - ~ 2025-05-20
+projeto-angular ~ TypeScript ~ st0 ~ fk0 ~ kb3522 ~ pub ~ own ~ - ~ - ~ 2025-05-20
+Projeto_FordEnter ~ - ~ st0 ~ fk0 ~ kb214 ~ pub ~ FORK ~ - ~ Fork ~ 2025-05-14
+README.md ~ - ~ st0 ~ fk0 ~ kb4 ~ pub ~ own ~ - ~ - ~ 2025-05-05
+angular-desafio ~ TypeScript ~ st0 ~ fk0 ~ kb38 ~ pub ~ own ~ - ~ - ~ 2025-04-22
+desafio-angular ~ - ~ st0 ~ fk0 ~ kb0 ~ pub ~ own ~ - ~ - ~ 2025-04-22
+angula- ~ TypeScript ~ st0 ~ fk0 ~ kb38 ~ pub ~ own ~ - ~ - ~ 2025-04-22
+formacao-typescript-projeto-curso01 ~ TypeScript ~ st0 ~ fk0 ~ kb76 ~ pub ~ FORK ~ - ~ Formação TypeScript: Projeto final do Curso 01 ~ 2025-04-14
+LGPD-DESAFIO ~ HTML ~ st0 ~ fk0 ~ kb1303 ~ pub ~ own ~ - ~ - ~ 2025-04-08
+estudando-alura ~ JavaScript ~ st0 ~ fk0 ~ kb1 ~ pub ~ own ~ - ~ - ~ 2025-03-20
+atvds-alura ~ CSS ~ st0 ~ fk0 ~ kb1 ~ pub ~ own ~ - ~ - ~ 2025-03-14
+senai2 ~ - ~ st0 ~ fk0 ~ kb0 ~ pub ~ own ~ - ~ - ~ 2025-03-07
+senai1 ~ - ~ st0 ~ fk0 ~ kb0 ~ pub ~ own ~ - ~ - ~ 2025-03-07
+instalando_em_casa ~ HTML ~ st0 ~ fk0 ~ kb1958 ~ pub ~ own ~ - ~ - ~ 2025-02-18
+desafio-versionamento-metologias-ageis ~ HTML ~ st0 ~ fk0 ~ kb6 ~ pub ~ own ~ - ~ - ~ 2025-02-18
+numero-secreto ~ HTML ~ st0 ~ fk0 ~ kb1959 ~ pub ~ own ~ - ~ - ~ 2025-02-14

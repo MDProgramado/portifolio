@@ -1,0 +1,306 @@
+- generic [ref=f3e2]:
+  - generic [ref=f3e3]:
+    - link "Skip to content" [ref=f3e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner [ref=f3e9]:
+      - heading "Navigation Menu" [level=2] [ref=f3e10]
+      - generic [ref=f3e11]:
+        - link "Homepage" [ref=f3e14] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f3e17]:
+          - navigation "Global" [ref=f3e18]:
+            - list [ref=f3e19]:
+              - listitem [ref=f3e20]:
+                - button "Products" [ref=f3e22] [cursor=pointer]
+              - listitem [ref=f3e25]:
+                - button "Developers" [ref=f3e27] [cursor=pointer]
+              - listitem [ref=f3e30]:
+                - button "Businesses" [ref=f3e32] [cursor=pointer]
+              - listitem [ref=f3e35]:
+                - button "Resources" [ref=f3e37] [cursor=pointer]
+              - listitem [ref=f3e40]:
+                - link "Pricing" [ref=f3e41] [cursor=pointer]:
+                  - /url: https://github.com/pricing
+          - generic [ref=f3e42]:
+            - button "Search or jump to, type / to search" [ref=f3e44] [cursor=pointer]:
+              - generic [ref=f3e47]:
+                - generic [ref=f3e48]: Search
+                - generic [aria-hidden] [ref=f3e49]: /
+            - generic [ref=f3e50]:
+              - link "Sign in" [ref=f3e52] [cursor=pointer]:
+                - /url: /login?return_to=https%3A%2F%2Fgithub.com%2FMDProgramado%2Fagente_ia_whatsapp
+              - link "Sign up" [ref=f3e55] [cursor=pointer]:
+                - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=MDProgramado%2Fagente_ia_whatsapp
+              - button "Appearance settings" [ref=f3e58] [cursor=pointer]
+  - main [ref=f3e65]:
+    - generic "Global navigation menu" [ref=f3e68]:
+      - navigation "Breadcrumbs" [ref=f3e71]:
+        - list [ref=f3e72]:
+          - listitem [ref=f3e73]:
+            - link "MDProgramado" [ref=f3e74] [cursor=pointer]:
+              - /url: /MDProgramado
+          - listitem [ref=f3e76]:
+            - link "agente_ia_whatsapp" [ref=f3e77] [cursor=pointer]:
+              - /url: /MDProgramado/agente_ia_whatsapp
+      - heading "Repository navigation" [level=2] [ref=f3e80]
+      - navigation "Repository" [ref=f3e81]:
+        - list [ref=f3e82]:
+          - listitem [ref=f3e83]:
+            - link "Code" [ref=f3e84] [cursor=pointer]:
+              - /url: /MDProgramado/agente_ia_whatsapp
+          - listitem [ref=f3e89]:
+            - link "Issues" [ref=f3e90] [cursor=pointer]:
+              - /url: /MDProgramado/agente_ia_whatsapp/issues
+          - listitem [ref=f3e96]:
+            - link "Pull requests" [ref=f3e97] [cursor=pointer]:
+              - /url: /MDProgramado/agente_ia_whatsapp/pulls
+          - listitem [ref=f3e102]:
+            - link "Actions" [ref=f3e103] [cursor=pointer]:
+              - /url: /MDProgramado/agente_ia_whatsapp/actions
+          - listitem [ref=f3e108]:
+            - link "Projects" [ref=f3e109] [cursor=pointer]:
+              - /url: /MDProgramado/agente_ia_whatsapp/projects
+          - listitem [ref=f3e114]:
+            - link "Security and quality" [ref=f3e115] [cursor=pointer]:
+              - /url: /MDProgramado/agente_ia_whatsapp/security
+          - listitem [ref=f3e120]:
+            - link "Insights" [ref=f3e121] [cursor=pointer]:
+              - /url: /MDProgramado/agente_ia_whatsapp/pulse
+    - generic [ref=f3e138]:
+      - generic [ref=f3e142]:
+        - generic [ref=f3e145]:
+          - img "MDProgramado" [ref=f3e146]
+          - generic "agente_ia_whatsapp" [ref=f3e147]:
+            - strong [ref=f3e148]:
+              - link "agente_ia_whatsapp" [ref=f3e149] [cursor=pointer]:
+                - /url: /MDProgramado/agente_ia_whatsapp
+          - generic [ref=f3e150]: Public
+        - list [ref=f3e152]:
+          - listitem [ref=f3e153]:
+            - link "You must be signed in to change notification settings" [ref=f3e154] [cursor=pointer]:
+              - /url: /login?return_to=%2FMDProgramado%2Fagente_ia_whatsapp
+              - generic [ref=f3e155]: Notifications
+          - listitem [ref=f3e157]:
+            - link "You must be signed in to fork a repository" [ref=f3e158] [cursor=pointer]:
+              - /url: /login?return_to=%2FMDProgramado%2Fagente_ia_whatsapp
+              - generic [ref=f3e160]:
+                - text: Fork
+                - generic [aria-hidden] [ref=f3e161]: "0"
+                - generic [ref=f3e162]: (0)
+          - listitem [ref=f3e163]:
+            - link "Star (1)" [ref=f3e164] [cursor=pointer]:
+              - /url: /login?return_to=%2FMDProgramado%2Fagente_ia_whatsapp
+              - generic [ref=f3e166]:
+                - text: Star
+                - generic [aria-hidden] [ref=f3e167]: "1"
+                - generic [ref=f3e168]: (1)
+      - generic [ref=f3e169]:
+        - generic [ref=f3e172]:
+          - generic [ref=f3e173]:
+            - generic [ref=f3e174]:
+              - button "main branch" [ref=f3e176] [cursor=pointer]:
+                - generic [ref=f3e177]: main
+              - generic [ref=f3e181]:
+                - link "Branches" [ref=f3e182] [cursor=pointer]:
+                  - /url: /MDProgramado/agente_ia_whatsapp/branches
+                - link "Tags" [ref=f3e185] [cursor=pointer]:
+                  - /url: /MDProgramado/agente_ia_whatsapp/tags
+            - generic [ref=f3e188]:
+              - combobox "Go to file" [ref=f3e196]
+              - button "Code" [ref=f3e197] [cursor=pointer]
+          - generic [ref=f3e201]:
+            - generic [ref=f3e203]:
+              - heading "Latest commit" [level=2] [ref=f3e204]
+              - generic [ref=f3e207]:
+                - heading "History" [level=2] [ref=f3e208]
+                - link "32 Commits" [ref=f3e209] [cursor=pointer]:
+                  - /url: /MDProgramado/agente_ia_whatsapp/commits/main/
+            - heading "Folders and files" [level=2] [ref=f3e212]
+            - table "Folders and files" [ref=f3e214]:
+              - rowgroup:
+                - row "Name Last commit message Last commit date":
+                  - columnheader "Name"
+                  - columnheader "Last commit message"
+                  - columnheader "Last commit date"
+              - rowgroup [ref=f3e215]:
+                - row [ref=f3e216]:
+                  - cell [ref=f3e217]:
+                    - link ".planning, (Directory)" [ref=f3e224] [cursor=pointer]:
+                      - /url: /MDProgramado/agente_ia_whatsapp/tree/main/.planning
+                      - text: .planning
+                  - cell [ref=f3e225]
+                  - cell [ref=f3e227]
+                - row [ref=f3e230]:
+                  - cell [ref=f3e231]:
+                    - link ".ruler, (Directory)" [ref=f3e238] [cursor=pointer]:
+                      - /url: /MDProgramado/agente_ia_whatsapp/tree/main/.ruler
+                      - text: .ruler
+                  - cell [ref=f3e239]
+                  - cell [ref=f3e241]
+                - row [ref=f3e244]:
+                  - cell [ref=f3e245]:
+                    - link "docs, (Directory)" [ref=f3e252] [cursor=pointer]:
+                      - /url: /MDProgramado/agente_ia_whatsapp/tree/main/docs
+                      - text: docs
+                  - cell [ref=f3e253]
+                  - cell [ref=f3e255]
+                - row [ref=f3e258]:
+                  - cell [ref=f3e259]:
+                    - link "scripts, (Directory)" [ref=f3e266] [cursor=pointer]:
+                      - /url: /MDProgramado/agente_ia_whatsapp/tree/main/scripts
+                      - text: scripts
+                  - cell [ref=f3e267]
+                  - cell [ref=f3e269]
+                - row [ref=f3e272]:
+                  - cell [ref=f3e273]:
+                    - link "src, (Directory)" [ref=f3e280] [cursor=pointer]:
+                      - /url: /MDProgramado/agente_ia_whatsapp/tree/main/src
+                      - text: src
+                  - cell [ref=f3e281]
+                  - cell [ref=f3e283]
+                - row [ref=f3e286]:
+                  - cell [ref=f3e287]:
+                    - link "tests, (Directory)" [ref=f3e294] [cursor=pointer]:
+                      - /url: /MDProgramado/agente_ia_whatsapp/tree/main/tests
+                      - text: tests
+                  - cell [ref=f3e295]
+                  - cell [ref=f3e297]
+                - row [ref=f3e300]:
+                  - cell [ref=f3e301]:
+                    - link ".env.example, (File)" [ref=f3e308] [cursor=pointer]:
+                      - /url: /MDProgramado/agente_ia_whatsapp/blob/main/.env.example
+                      - text: .env.example
+                  - cell [ref=f3e309]
+                  - cell [ref=f3e311]
+                - row [ref=f3e314]:
+                  - cell [ref=f3e315]:
+                    - link ".gitignore, (File)" [ref=f3e322] [cursor=pointer]:
+                      - /url: /MDProgramado/agente_ia_whatsapp/blob/main/.gitignore
+                      - text: .gitignore
+                  - cell [ref=f3e323]
+                  - cell [ref=f3e325]
+                - row [ref=f3e328]:
+                  - cell [ref=f3e329]:
+                    - link "AGENTS.md, (File)" [ref=f3e336] [cursor=pointer]:
+                      - /url: /MDProgramado/agente_ia_whatsapp/blob/main/AGENTS.md
+                      - text: AGENTS.md
+                  - cell [ref=f3e337]
+                  - cell [ref=f3e339]
+                - row [ref=f3e342]:
+                  - cell [ref=f3e343]:
+                    - link "biome.json, (File)" [ref=f3e350] [cursor=pointer]:
+                      - /url: /MDProgramado/agente_ia_whatsapp/blob/main/biome.json
+                      - text: biome.json
+                  - cell [ref=f3e351]
+                  - cell [ref=f3e353]
+                - row [ref=f3e356]:
+                  - cell [ref=f3e357]:
+                    - link "drizzle.config.ts, (File)" [ref=f3e364] [cursor=pointer]:
+                      - /url: /MDProgramado/agente_ia_whatsapp/blob/main/drizzle.config.ts
+                      - text: drizzle.config.ts
+                  - cell [ref=f3e365]
+                  - cell [ref=f3e367]
+                - row [ref=f3e370]:
+                  - cell [ref=f3e371]:
+                    - link "main.py, (File)" [ref=f3e378] [cursor=pointer]:
+                      - /url: /MDProgramado/agente_ia_whatsapp/blob/main/main.py
+                      - text: main.py
+                  - cell [ref=f3e379]
+                  - cell [ref=f3e381]
+                - row [ref=f3e384]:
+                  - cell [ref=f3e385]:
+                    - link "opencode.json, (File)" [ref=f3e392] [cursor=pointer]:
+                      - /url: /MDProgramado/agente_ia_whatsapp/blob/main/opencode.json
+                      - text: opencode.json
+                  - cell [ref=f3e393]
+                  - cell [ref=f3e395]
+                - row [ref=f3e398]:
+                  - cell [ref=f3e399]:
+                    - link "package-lock.json, (File)" [ref=f3e406] [cursor=pointer]:
+                      - /url: /MDProgramado/agente_ia_whatsapp/blob/main/package-lock.json
+                      - text: package-lock.json
+                  - cell [ref=f3e407]
+                  - cell [ref=f3e409]
+                - row [ref=f3e412]:
+                  - cell [ref=f3e413]:
+                    - link "package.json, (File)" [ref=f3e420] [cursor=pointer]:
+                      - /url: /MDProgramado/agente_ia_whatsapp/blob/main/package.json
+                      - text: package.json
+                  - cell [ref=f3e421]
+                  - cell [ref=f3e423]
+                - row [ref=f3e426]:
+                  - cell [ref=f3e427]:
+                    - link "tsconfig.json, (File)" [ref=f3e434] [cursor=pointer]:
+                      - /url: /MDProgramado/agente_ia_whatsapp/blob/main/tsconfig.json
+                      - text: tsconfig.json
+                  - cell [ref=f3e435]
+                  - cell [ref=f3e437]
+                - row [ref=f3e440]:
+                  - cell [ref=f3e441]:
+                    - link "vitest.config.ts, (File)" [ref=f3e448] [cursor=pointer]:
+                      - /url: /MDProgramado/agente_ia_whatsapp/blob/main/vitest.config.ts
+                      - text: vitest.config.ts
+                  - cell [ref=f3e449]
+                  - cell [ref=f3e451]
+        - generic [ref=f3e456]:
+          - generic [ref=f3e457]:
+            - heading "About" [level=2] [ref=f3e458]
+            - generic [ref=f3e459]: No description, website, or topics provided.
+            - generic [ref=f3e460]:
+              - link "Activity" [ref=f3e463] [cursor=pointer]:
+                - /url: /MDProgramado/agente_ia_whatsapp/activity
+              - generic [ref=f3e466]:
+                - heading "Stars" [level=3] [ref=f3e467]
+                - generic [ref=f3e469]:
+                  - strong [ref=f3e472]: "1"
+                  - text: star
+                - heading "Watchers" [level=3] [ref=f3e473]
+                - generic [ref=f3e475]:
+                  - strong [ref=f3e478]: "0"
+                  - text: watching
+                - heading "Forks" [level=3] [ref=f3e479]
+                - link [ref=f3e481] [cursor=pointer]:
+                  - /url: /MDProgramado/agente_ia_whatsapp/forks
+                  - strong [ref=f3e485]: "0"
+                  - text: forks
+            - link "Report repository" [ref=f3e487] [cursor=pointer]:
+              - /url: /contact/report-content?content_url=https%3A%2F%2Fgithub.com%2FMDProgramado%2Fagente_ia_whatsapp&report=MDProgramado+%28user%29
+          - heading "Releases" [level=2] [ref=f3e489]
+          - heading "Packages" [level=2] [ref=f3e493]
+          - heading "Contributors" [level=2] [ref=f3e496]
+          - heading "Languages" [level=2] [ref=f3e499]
+  - contentinfo [ref=f3e502]:
+    - heading "Footer" [level=2] [ref=f3e503]
+    - generic [ref=f3e504]:
+      - generic [ref=f3e505]:
+        - link "GitHub Homepage" [ref=f3e506] [cursor=pointer]:
+          - /url: https://github.com
+        - generic [ref=f3e509]: © 2026 GitHub, Inc.
+      - navigation "Footer" [ref=f3e510]:
+        - heading "Footer navigation" [level=3] [ref=f3e511]
+        - list "Footer navigation" [ref=f3e512]:
+          - listitem [ref=f3e513]:
+            - link "Terms" [ref=f3e514] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+          - listitem [ref=f3e515]:
+            - link "Privacy" [ref=f3e516] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+          - listitem [ref=f3e517]:
+            - link "Security" [ref=f3e518] [cursor=pointer]:
+              - /url: https://github.com/security
+          - listitem [ref=f3e519]:
+            - link "Status" [ref=f3e520] [cursor=pointer]:
+              - /url: https://www.githubstatus.com/
+          - listitem [ref=f3e521]:
+            - link "Community" [ref=f3e522] [cursor=pointer]:
+              - /url: https://github.community/
+          - listitem [ref=f3e523]:
+            - link "Docs" [ref=f3e524] [cursor=pointer]:
+              - /url: https://docs.github.com/
+          - listitem [ref=f3e525]:
+            - link "Contact" [ref=f3e526] [cursor=pointer]:
+              - /url: https://support.github.com?tags=dotcom-footer
+          - listitem [ref=f3e527]:
+            - button "Manage cookies" [ref=f3e529] [cursor=pointer]
+          - listitem [ref=f3e530]:
+            - button "Do not share my personal information" [ref=f3e532] [cursor=pointer]

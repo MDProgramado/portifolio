@@ -1,0 +1,25 @@
+- generic [active] [ref=e1]:
+  - alert [ref=e2]
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - link [ref=e6] [cursor=pointer]:
+        - /url: /
+      - heading "ObraFlow" [level=1] [ref=e10]
+      - paragraph [ref=e11]: Gestão de Pedidos e Alçadas
+    - generic [ref=e12]:
+      - generic [ref=e13]:
+        - heading "Entrar na sua conta" [level=3] [ref=e14]
+        - paragraph [ref=e15]: Use suas credenciais para acessar o sistema
+      - generic [ref=e17]:
+        - generic [ref=e18]:
+          - text: E-mail
+          - textbox "E-mail" [disabled] [ref=e19]:
+            - /placeholder: seu@email.com
+            - text: amanda.souza@obraflow.com.br
+        - generic [ref=e20]:
+          - text: Senha
+          - textbox "Senha" [disabled] [ref=e21]:
+            - /placeholder: ••••••••
+            - text: obraflow123
+        - button "Entrando..." [disabled]
+      - generic [ref=e23]: ObraFlow - Sistema de Gestão de Alçadas
