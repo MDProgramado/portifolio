@@ -1,0 +1,18 @@
+# dependências e build
+node_modules/
+dist/
+.vercel/
+
+# ambiente
+.env
+.env.*
+!.env.example
+
+# ferramentas locais (perfil de navegador, capturas, logs)
+.taste-skill/
+.playwright-mcp/
+*.log
+
+# sistema
+.DS_Store
+Thumbs.db

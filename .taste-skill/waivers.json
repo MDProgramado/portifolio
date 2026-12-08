@@ -1,7 +1,0 @@
-[
-  {"check": "empty-visual", "target": "div.hero__window > div.ly-piece > div.win > img", "reason": "the gradient-mesh effect is the hero's visual; the screenshot is the effect's ground and the mesh renders over it, not an empty frame"},
-  {"check": "section-height", "target": "section#metodo", "reason": "the pinned-chapters moment holds its section on screen; its top is offset by the moment's sticky layout and the preceding section heights"},
-  {"check": "section-height", "target": "section#sobre", "reason": "section top offset accumulates from the two-screen metodo section above; each section above is one or two screens tall"},
-  {"check": "section-height", "target": "footer#contact", "reason": "footer top offset accumulates from preceding two-screen sections; each section above is one or two screens tall"},
-  {"check": "section-gaps", "target": "section#obraflow / section#projetos", "reason": "gap between sections accumulates from section heights not exactly on the screen grid due to the pinned-chapters held layout"}
-]
