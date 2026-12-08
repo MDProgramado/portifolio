@@ -12,6 +12,8 @@ import { initAnchors } from './anchors.js';
 import { marquee } from './marquee.js';
 import { chaptersPinned, chaptersStacked } from './chapters.js';
 import { corePackets, diagram } from './diagram.js';
+import { buildToCorner, casePort, corePointer, cornerToContact, heroToBuild, syncCore } from './core.js';
+import { core, glOn } from '../three/state.js';
 import { magnetic, tilt } from './pointer.js';
 import { closing, heading, rise, standUp, timeline } from './scroll.js';
 
@@ -29,16 +31,21 @@ function build({ desktop, fine }, signal) {
   const add = (fn) => fn && cleanups.push(fn);
 
   navVisibility(opts);
-  add(corePackets());
+  core.desktop = desktop;
+  corePointer({ fine, signal });
+  if (!glOn()) add(corePackets());
+  if (desktop) heroToBuild();
   gsap.to('.hint', { opacity: 0, duration: DUR.quick, scrollTrigger: { start: 40, toggleActions: 'play none none reverse' } });
   add(marquee(opts));
 
   heading($('#como-h'));
   add(desktop ? chaptersPinned(opts) : chaptersStacked());
 
+  if (desktop) buildToCorner();
   heading($('#projetos-h'));
   for (const item of $$('.case')) {
     const visual = $('.case__visual', item);
+    if (desktop) casePort(item);
     const stage = $('.stage', visual);
     rise(item.firstElementChild.children, item);
     if (!stage) add(diagram($('.diagram', visual)));
@@ -48,6 +55,7 @@ function build({ desktop, fine }, signal) {
     }
   }
 
+  if (desktop) cornerToContact();
   heading($('#mais-h'));
   ScrollTrigger.batch('.card', {
     start: 'top 88%', once: true,
@@ -83,6 +91,7 @@ export function initMotion() {
       const unmark = navActive({ motion });
       if (motion) playIntro();
       else skipIntro();
+      syncCore();
       return () => {
         listeners.abort();
         unmark();

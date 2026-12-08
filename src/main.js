@@ -7,6 +7,7 @@ import './styles/sections/build.css';
 import './styles/sections/cases.css';
 import './styles/sections/rest.css';
 import './styles/motion.css';
+import './styles/three.css';
 
 import { initMotion } from './motion/index.js';
 import { initMenu } from './ui/menu.js';

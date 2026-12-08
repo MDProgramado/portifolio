@@ -1,5 +1,6 @@
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { core } from '../three/state.js';
 import { rise } from './scroll.js';
 import { EASE } from './tokens.js';
 
@@ -10,6 +11,7 @@ const steps = [...section.querySelectorAll('.steps button')];
 const N = chapters.length;
 
 function light(i) {
+  core.chapter = i;
   layers.forEach((l, k) => l.classList.toggle('is-on', k === i));
   chapters.forEach((c, k) => c.classList.toggle('is-on', k === i));
   steps.forEach((s, k) => (k === i ? s.setAttribute('aria-current', 'step') : s.removeAttribute('aria-current')));
@@ -37,7 +39,8 @@ export function chaptersPinned({ signal }) {
     },
     onUpdate: () => update(Math.min(N - 1, Math.floor(tl.time() + 0.05))),
   });
-  tl.to(layers, { y: 0, duration: 0.6, ease: EASE.out }, 0.1);
+  tl.to(layers, { y: 0, duration: 0.6, ease: EASE.out }, 0.1)
+    .fromTo(core, { explode: 0 }, { explode: 1, duration: 0.6, ease: EASE.both }, 0);
   chapters.forEach((chapter, i) => {
     tl.fromTo(steps[i].querySelector('i'), { scaleX: 0 }, { scaleX: 1, duration: 1, ease: 'none' }, i);
     if (i === 0) return;

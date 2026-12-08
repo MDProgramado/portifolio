@@ -1,4 +1,5 @@
 import { gsap } from 'gsap';
+import { glOn } from '../three/state.js';
 import { DUR, EASE, STAGGER } from './tokens.js';
 import { revealLines } from './text.js';
 
@@ -20,12 +21,14 @@ export async function playIntro() {
   if (late || !root.classList.contains('anim') || window.scrollY > 200) return;
 
   const rise = { y: 20, autoAlpha: 0, duration: DUR.base, ease: EASE.out, clearProps: 'all' };
-  gsap.timeline()
+  const tl = gsap.timeline()
     .add(revealLines(h1, { keep: true }), 0)
     .from('.hero__who', rise, 0.15)
     .from('.hero__lead', rise, 0.2)
-    .from(['.pill', '.hero__cta'], { ...rise, stagger: STAGGER.base }, 0.35)
-    // o núcleo monta de fora para dentro
+    .from(['.pill', '.hero__cta'], { ...rise, stagger: STAGGER.base }, 0.35);
+  if (glOn()) return; // o núcleo em 3D tem a própria entrada
+  // o desenho monta de fora para dentro
+  tl
     .from('.core > .hx', {
       scale: 0.6, autoAlpha: 0, transformOrigin: '50% 50%',
       duration: DUR.slow, ease: EASE.hero, stagger: 0.14, clearProps: 'all',

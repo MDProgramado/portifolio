@@ -1,3 +1,5 @@
+import { setGl } from '../three/state.js';
+
 // Animações ligadas = classe "anim" no <html>. O script do <head> decide antes
 // do primeiro paint; daqui em diante este módulo é o dono da classe.
 const KEY = 'motion';
@@ -10,6 +12,7 @@ export const motionOn = () => root.classList.contains('anim');
 export function applyPreference(systemReduces) {
   const on = choice ? choice === 'full' : !systemReduces;
   root.classList.toggle('anim', on);
+  setGl(on);
   for (const b of document.querySelectorAll('[data-motion-toggle]')) b.setAttribute('aria-pressed', String(!on));
   return on;
 }

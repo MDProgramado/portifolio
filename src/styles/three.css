@@ -1,0 +1,39 @@
+/* Núcleo 3D. "gl" = a página conta com ele; "gl-ready" = já está na tela. */
+.gl .core { visibility: hidden !important; animation: none !important; }
+.gl .core-slot { touch-action: pan-y; }
+
+.gl-canvas { position: fixed; inset: 0 auto auto 0; width: 100vw; height: 100vh; height: 100lvh; z-index: -1; pointer-events: none; }
+.gl-labels { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: clip; }
+.gl-front :is(.gl-canvas, .gl-labels) { z-index: 5; }
+.gl-labels span { position: absolute; top: 0; left: 0; white-space: nowrap; opacity: 0; will-change: transform; }
+.gl-port { font: 500 13px/1 var(--mono); color: var(--ink-2); translate: -50% 0; }
+.gl-port.is-on { color: var(--accent); }
+.gl-layer { display: flex; align-items: center; gap: 10px; font-size: 16px; line-height: 1; color: var(--muted); translate: 0 -50%; transition: color 300ms; }
+.gl-layer::before { content: ""; width: 28px; height: 1px; background: var(--line-strong); }
+.gl-layer b { font: 500 13px/1 var(--mono); color: var(--accent); }
+.gl-layer.is-on { color: var(--ink); }
+
+/* o núcleo passa por trás da faixa, nunca por trás do texto dela */
+.gl .stack { background: var(--bg); }
+.gl .layers { visibility: hidden; }
+
+.contact > .section { position: relative; }
+.contact__slot { display: none; }
+@media (min-width: 1000px) {
+  .gl .contact__slot { display: block; position: absolute; right: 0; top: 12%; width: 32%; height: 76%; }
+}
+
+@media (max-width: 999px) {
+  .gl .contact__slot { display: block; height: 220px; margin-bottom: var(--s-5); }
+  /* o núcleo fica no topo, aceso na camada do bloco que está sendo lido */
+  .gl .build__grid { display: block; }
+  .gl .build__visual {
+    position: sticky; top: 0; z-index: 4; width: auto; max-width: none;
+    margin-inline: calc(-1 * var(--gutter)); padding: 12px 0 8px; background: var(--bg); border-bottom: 1px solid var(--line);
+  }
+  .gl .layers { width: 100%; height: 236px; }
+  .gl .chapter:first-child { border-top: 0; }
+  .gl-layer { font-size: 13px; gap: 8px; }
+  .gl-layer b { font-size: 12px; }
+  .gl-port { font-size: 12px; }
+}
