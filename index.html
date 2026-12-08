@@ -17,7 +17,16 @@
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="__SITE_URL__/">
 <meta name="theme-color" content="#0a0d14">
-<script type="module" src="/src/main.js"></script>
+<link rel="preload" href="/node_modules/@fontsource-variable/reddit-sans/files/reddit-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  // Animações ligadas? Decidido antes do primeiro paint para nada piscar.
+  (function () {
+    var m = null;
+    try { m = localStorage.getItem('motion'); } catch (e) {}
+    if (m ? m === 'full' : !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('anim');
+  })();
+</script>
+<script type="module" src="/src/main.js" onerror="document.documentElement.classList.remove('anim')"></script>
 </head>
 <body>
 
@@ -31,6 +40,7 @@
       <a href="#como">Como eu construo</a>
       <a href="#sobre">Sobre</a>
       <a href="#contato">Contato</a>
+      <span class="nav__line" aria-hidden="true"></span>
     </nav>
     <div class="nav__end">
       <a class="icon-btn" href="https://github.com/MDProgramado" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true"><use href="/icons.svg#github"/></svg></a>
@@ -78,11 +88,12 @@
       </div>
       <svg class="core" viewBox="20 90 600 530" aria-hidden="true" focusable="false"><path class="hx-link" d="M92 162 C110 250 150 290 205 318"/><path class="hx-link" d="M548 162 C530 250 490 290 435 318"/><path class="hx-link" d="M86 424 C110 412 120 404 138 396"/><path class="hx-link" d="M554 424 C530 412 520 404 502 396"/><path class="hx-link" d="M320 556 V530"/><g class="hx hx--adaptadores"><polygon class="hx-side hx-side--r" points="552,418 436,522.5 436,468.5 552,364"/><polygon class="hx-side hx-side--l" points="204,522.5 88,418 88,364 204,468.5"/><polygon class="hx-side hx-side--f" points="436,522.5 204,522.5 204,468.5 436,468.5"/><polygon class="hx-top" points="552,364 436,468.5 204,468.5 88,364 204,259.5 436,259.5"/><text class="hx-label" x="320" y="495.5" text-anchor="middle" dominant-baseline="central">ADAPTADORES</text></g><g class="hx hx--aplicacao"><polygon class="hx-side hx-side--r" points="478,350 399,421.2 399,343.2 478,272"/><polygon class="hx-side hx-side--l" points="241,421.2 162,350 162,272 241,343.2"/><polygon class="hx-side hx-side--f" points="399,421.2 241,421.2 241,343.2 399,343.2"/><polygon class="hx-top" points="478,272 399,343.2 241,343.2 162,272 241,200.8 399,200.8"/><text class="hx-label" x="320" y="382.2" text-anchor="middle" dominant-baseline="central">APLICAÇÃO</text></g><g class="hx hx--dominio"><polygon class="hx-side hx-side--r" points="406,258 363,296.7 363,200.7 406,162"/><polygon class="hx-side hx-side--l" points="277,296.7 234,258 234,162 277,200.7"/><polygon class="hx-side hx-side--f" points="363,296.7 277,296.7 277,200.7 363,200.7"/><polygon class="hx-top" points="406,162 363,200.7 277,200.7 234,162 277,123.3 363,123.3"/><text class="hx-label" x="320" y="248.7" text-anchor="middle" dominant-baseline="central">DOMÍNIO</text></g><g class="hx-port"><g class="hx hx--port"><polygon class="hx-side hx-side--r" points="116,150 104,160.8 104,150.8 116,140"/><polygon class="hx-side hx-side--l" points="80,160.8 68,150 68,140 80,150.8"/><polygon class="hx-side hx-side--f" points="104,160.8 80,160.8 80,150.8 104,150.8"/><polygon class="hx-top" points="116,140 104,150.8 80,150.8 68,140 80,129.2 104,129.2"/></g><text class="hx-portlabel" x="92" y="184" text-anchor="middle">IA</text></g><g class="hx-port"><g class="hx hx--port"><polygon class="hx-side hx-side--r" points="572,150 560,160.8 560,150.8 572,140"/><polygon class="hx-side hx-side--l" points="536,160.8 524,150 524,140 536,150.8"/><polygon class="hx-side hx-side--f" points="560,160.8 536,160.8 536,150.8 560,150.8"/><polygon class="hx-top" points="572,140 560,150.8 536,150.8 524,140 536,129.2 560,129.2"/></g><text class="hx-portlabel" x="548" y="184" text-anchor="middle">Fila</text></g><g class="hx-port"><g class="hx hx--port"><polygon class="hx-side hx-side--r" points="86,428 74,438.8 74,428.8 86,418"/><polygon class="hx-side hx-side--l" points="50,438.8 38,428 38,418 50,428.8"/><polygon class="hx-side hx-side--f" points="74,438.8 50,438.8 50,428.8 74,428.8"/><polygon class="hx-top" points="86,418 74,428.8 50,428.8 38,418 50,407.2 74,407.2"/></g><text class="hx-portlabel" x="62" y="462" text-anchor="middle">API</text></g><g class="hx-port"><g class="hx hx--port"><polygon class="hx-side hx-side--r" points="602,428 590,438.8 590,428.8 602,418"/><polygon class="hx-side hx-side--l" points="566,438.8 554,428 554,418 566,428.8"/><polygon class="hx-side hx-side--f" points="590,438.8 566,438.8 566,428.8 590,428.8"/><polygon class="hx-top" points="602,418 590,428.8 566,428.8 554,418 566,407.2 590,407.2"/></g><text class="hx-portlabel" x="578" y="462" text-anchor="middle">Banco</text></g><g class="hx-port"><g class="hx hx--port"><polygon class="hx-side hx-side--r" points="344,570 332,580.8 332,570.8 344,560"/><polygon class="hx-side hx-side--l" points="308,580.8 296,570 296,560 308,570.8"/><polygon class="hx-side hx-side--f" points="332,580.8 308,580.8 308,570.8 332,570.8"/><polygon class="hx-top" points="344,560 332,570.8 308,570.8 296,560 308,549.2 332,549.2"/></g><text class="hx-portlabel" x="320" y="604" text-anchor="middle">Deploy</text></g><circle class="hx-packet" cx="107" cy="226" r="3.5"/><circle class="hx-packet" cx="534" cy="220" r="3.5"/><circle class="hx-packet" cx="112" cy="411" r="3.5"/><circle class="hx-packet" cx="522" cy="409" r="3.5"/><circle class="hx-packet" cx="320" cy="543" r="3.5"/><circle class="hx-packet" cx="170" cy="297" r="3.5"/><circle class="hx-packet" cx="468" cy="299" r="3.5"/></svg>
     </div>
+    <svg class="hint i" aria-hidden="true"><use href="/icons.svg#scroll"/></svg>
   </section>
 
   <section class="stack" aria-label="Tecnologias">
-    <div class="wrap">
-      <ul>
+    <div class="stack__view">
+      <div class="stack__track"><ul>
         <li><svg class="i" aria-hidden="true"><use href="/icons.svg#python"/></svg>Python</li>
         <li><svg class="i" aria-hidden="true"><use href="/icons.svg#fastapi"/></svg>FastAPI</li>
         <li><svg class="i" aria-hidden="true"><use href="/icons.svg#hex"/></svg>SQLAlchemy</li>
@@ -97,20 +108,21 @@
         <li><svg class="i" aria-hidden="true"><use href="/icons.svg#hex"/></svg>Playwright</li>
         <li><svg class="i" aria-hidden="true"><use href="/icons.svg#mcp"/></svg>MCP</li>
         <li><svg class="i" aria-hidden="true"><use href="/icons.svg#hex"/></svg>LLMs e RAG</li>
-      </ul>
+      </ul></div>
     </div>
+    <button class="motion-toggle" type="button" data-motion-toggle aria-pressed="false"><svg class="i" aria-hidden="true"><use href="/icons.svg#pause"/></svg><span>Reduzir animações</span></button>
   </section>
 
-  <section class="section" id="como" aria-labelledby="como-h">
-    <div class="wrap">
+  <section class="section build" id="como" aria-labelledby="como-h">
+    <div class="wrap build__pin">
       <div class="section-head">
         <h2 id="como-h">Como eu construo</h2>
         <p>Começo pela regra de negócio. Banco, API e IA se encaixam em volta dela.</p>
       </div>
       <div class="build__grid">
-        <div class="build__visual"><svg class="layers" viewBox="10 10 480 640" aria-hidden="true" focusable="false"><path class="hx-link" d="M170 70 V560"/><g class="layer" data-layer="1"><g class="hx hx--dominio"><polygon class="hx-side hx-side--r" points="310,560 240,623 240,593 310,530"/><polygon class="hx-side hx-side--l" points="100,623 30,560 30,530 100,593"/><polygon class="hx-side hx-side--f" points="240,623 100,623 100,593 240,593"/><polygon class="hx-top" points="310,530 240,593 100,593 30,530 100,467 240,467"/></g><path class="hx-leader" d="M312 545 H352"/><text class="hx-layerlabel" x="362" y="545" dominant-baseline="central"><tspan class="hx-layern">1</tspan><tspan dx="10">Domínio</tspan></text></g><g class="layer" data-layer="2"><g class="hx hx--plate"><polygon class="hx-side hx-side--r" points="310,452 240,515 240,485 310,422"/><polygon class="hx-side hx-side--l" points="100,515 30,452 30,422 100,485"/><polygon class="hx-side hx-side--f" points="240,515 100,515 100,485 240,485"/><polygon class="hx-top" points="310,422 240,485 100,485 30,422 100,359 240,359"/></g><path class="hx-leader" d="M312 437 H352"/><text class="hx-layerlabel" x="362" y="437" dominant-baseline="central"><tspan class="hx-layern">2</tspan><tspan dx="10">APIs</tspan></text></g><g class="layer" data-layer="3"><g class="hx hx--plate"><polygon class="hx-side hx-side--r" points="310,344 240,407 240,377 310,314"/><polygon class="hx-side hx-side--l" points="100,407 30,344 30,314 100,377"/><polygon class="hx-side hx-side--f" points="240,407 100,407 100,377 240,377"/><polygon class="hx-top" points="310,314 240,377 100,377 30,314 100,251 240,251"/></g><path class="hx-leader" d="M312 329 H352"/><text class="hx-layerlabel" x="362" y="329" dominant-baseline="central"><tspan class="hx-layern">3</tspan><tspan dx="10">Dados</tspan></text></g><g class="layer" data-layer="4"><g class="hx hx--plate"><polygon class="hx-side hx-side--r" points="310,236 240,299 240,269 310,206"/><polygon class="hx-side hx-side--l" points="100,299 30,236 30,206 100,269"/><polygon class="hx-side hx-side--f" points="240,299 100,299 100,269 240,269"/><polygon class="hx-top" points="310,206 240,269 100,269 30,206 100,143 240,143"/></g><path class="hx-leader" d="M312 221 H352"/><text class="hx-layerlabel" x="362" y="221" dominant-baseline="central"><tspan class="hx-layern">4</tspan><tspan dx="10">IA</tspan></text></g><g class="layer" data-layer="5"><g class="hx hx--plate"><polygon class="hx-side hx-side--r" points="310,128 240,191 240,161 310,98"/><polygon class="hx-side hx-side--l" points="100,191 30,128 30,98 100,161"/><polygon class="hx-side hx-side--f" points="240,191 100,191 100,161 240,161"/><polygon class="hx-top" points="310,98 240,161 100,161 30,98 100,35 240,35"/></g><path class="hx-leader" d="M312 113 H352"/><text class="hx-layerlabel" x="362" y="113" dominant-baseline="central"><tspan class="hx-layern">5</tspan><tspan dx="10">Entrega</tspan></text></g></svg></div>
-        <ol>
-          <li class="chapter">
+        <div class="build__visual"><svg class="layers" viewBox="10 10 480 640" aria-hidden="true" focusable="false"><path class="hx-link" d="M170 70 V560"/><g class="layer is-on" data-layer="1"><g class="hx hx--plate"><polygon class="hx-side hx-side--r" points="310,560 240,623 240,593 310,530"/><polygon class="hx-side hx-side--l" points="100,623 30,560 30,530 100,593"/><polygon class="hx-side hx-side--f" points="240,623 100,623 100,593 240,593"/><polygon class="hx-top" points="310,530 240,593 100,593 30,530 100,467 240,467"/></g><path class="hx-leader" d="M312 545 H352"/><text class="hx-layerlabel" x="362" y="545" dominant-baseline="central"><tspan class="hx-layern">1</tspan><tspan dx="10">Domínio</tspan></text></g><g class="layer" data-layer="2"><g class="hx hx--plate"><polygon class="hx-side hx-side--r" points="310,452 240,515 240,485 310,422"/><polygon class="hx-side hx-side--l" points="100,515 30,452 30,422 100,485"/><polygon class="hx-side hx-side--f" points="240,515 100,515 100,485 240,485"/><polygon class="hx-top" points="310,422 240,485 100,485 30,422 100,359 240,359"/></g><path class="hx-leader" d="M312 437 H352"/><text class="hx-layerlabel" x="362" y="437" dominant-baseline="central"><tspan class="hx-layern">2</tspan><tspan dx="10">APIs</tspan></text></g><g class="layer" data-layer="3"><g class="hx hx--plate"><polygon class="hx-side hx-side--r" points="310,344 240,407 240,377 310,314"/><polygon class="hx-side hx-side--l" points="100,407 30,344 30,314 100,377"/><polygon class="hx-side hx-side--f" points="240,407 100,407 100,377 240,377"/><polygon class="hx-top" points="310,314 240,377 100,377 30,314 100,251 240,251"/></g><path class="hx-leader" d="M312 329 H352"/><text class="hx-layerlabel" x="362" y="329" dominant-baseline="central"><tspan class="hx-layern">3</tspan><tspan dx="10">Dados</tspan></text></g><g class="layer" data-layer="4"><g class="hx hx--plate"><polygon class="hx-side hx-side--r" points="310,236 240,299 240,269 310,206"/><polygon class="hx-side hx-side--l" points="100,299 30,236 30,206 100,269"/><polygon class="hx-side hx-side--f" points="240,299 100,299 100,269 240,269"/><polygon class="hx-top" points="310,206 240,269 100,269 30,206 100,143 240,143"/></g><path class="hx-leader" d="M312 221 H352"/><text class="hx-layerlabel" x="362" y="221" dominant-baseline="central"><tspan class="hx-layern">4</tspan><tspan dx="10">IA</tspan></text></g><g class="layer" data-layer="5"><g class="hx hx--plate"><polygon class="hx-side hx-side--r" points="310,128 240,191 240,161 310,98"/><polygon class="hx-side hx-side--l" points="100,191 30,128 30,98 100,161"/><polygon class="hx-side hx-side--f" points="240,191 100,191 100,161 240,161"/><polygon class="hx-top" points="310,98 240,161 100,161 30,98 100,35 240,35"/></g><path class="hx-leader" d="M312 113 H352"/><text class="hx-layerlabel" x="362" y="113" dominant-baseline="central"><tspan class="hx-layern">5</tspan><tspan dx="10">Entrega</tspan></text></g></svg></div>
+        <ol class="chapters">
+          <li class="chapter is-on">
             <span class="chapter__n" aria-hidden="true">1</span>
             <div>
               <h3>Domínio primeiro</h3>
@@ -151,6 +163,13 @@
             </div>
           </li>
         </ol>
+      </div>
+      <div class="steps" role="group" aria-label="Capítulos">
+        <button type="button"><i></i><span>Domínio</span></button>
+        <button type="button"><i></i><span>APIs</span></button>
+        <button type="button"><i></i><span>Dados</span></button>
+        <button type="button"><i></i><span>IA</span></button>
+        <button type="button"><i></i><span>Entrega</span></button>
       </div>
     </div>
   </section>
@@ -208,9 +227,11 @@
             </div>
           </div>
           <div class="case__visual">
+            <div class="stage">
             <div class="reel">
               <video src="/videos/controle-financeiro.mp4" poster="/videos/controle-financeiro.webp" width="340" height="604" preload="none" muted loop playsinline aria-label="Apresentação do Controle Financeiro: resumo do mês, gastos por categoria, importação de PDF e assistente"></video>
               <button class="reel__btn" type="button"><svg class="i" aria-hidden="true"><use href="/icons.svg#play"/></svg><span data-label>Assistir</span></button>
+            </div>
             </div>
           </div>
         </article>
@@ -236,12 +257,14 @@
             </div>
           </div>
           <div class="case__visual">
+            <div class="stage">
             <div class="window">
               <div class="window__bar" aria-hidden="true">obraflow / pedidos</div>
               <picture>
                 <source type="image/avif" srcset="/projetos/obraflow-pedidos-720.avif 720w, /projetos/obraflow-pedidos-1366.avif 1366w" sizes="(min-width: 1000px) 780px, 90vw">
                 <img src="/projetos/obraflow-pedidos-1366.webp" srcset="/projetos/obraflow-pedidos-720.webp 720w, /projetos/obraflow-pedidos-1366.webp 1366w" sizes="(min-width: 1000px) 780px, 90vw" width="1366" height="820" loading="lazy" alt="Lista de pedidos de compra do ObraFlow, com valor, situação e etapa de aprovação de cada um">
               </picture>
+            </div>
             </div>
           </div>
         </article>
@@ -290,9 +313,11 @@
             </div>
           </div>
           <div class="case__visual">
+            <div class="stage">
             <div class="reel">
               <video src="/videos/hefoglass.mp4" poster="/videos/hefoglass.webp" width="436" height="776" preload="none" muted loop playsinline aria-label="Apresentação do HefoGlass: orçamento com IA, PDF para o cliente, lista de compras, agenda e cobrança"></video>
               <button class="reel__btn" type="button"><svg class="i" aria-hidden="true"><use href="/icons.svg#play"/></svg><span data-label>Assistir</span></button>
+            </div>
             </div>
           </div>
         </article>
@@ -338,7 +363,7 @@
         </li>
         <li class="card" data-stack="typescript">
           <h3>Cardápio Web</h3>
-          <p>Cardápio digital de pizzaria com carrinho, pedidos e login.</p>
+          <p>Cardápio digital de pizzaria com carrinho, pedidos e login. Feito em equipe.</p>
           <ul class="chips" aria-label="Tecnologias"><li>Angular 19</li><li>Firebase</li></ul>
           <div class="card__links"><a class="link" href="https://cardapio-web-six.vercel.app" target="_blank" rel="noopener"><span>Ver no ar<span class="sr-only">: Cardápio Web</span></span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a><a class="link" href="https://github.com/MDProgramado/cardapio_web" target="_blank" rel="noopener"><span>Código<span class="sr-only"> do Cardápio Web</span></span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a></div>
         </li>
@@ -358,6 +383,7 @@
         <div>
           <h3>Trabalho</h3>
           <ol class="line">
+            <li class="line__ink" aria-hidden="true" role="presentation"></li>
             <li class="now">
               <h4>TITAN – Empresa Júnior UFBA</h4>
               <p class="role">Tech Lead e Gerente da Diretoria de Desenvolvimento</p>
@@ -389,6 +415,7 @@
         <div>
           <h3>Estudo</h3>
           <ol class="line">
+            <li class="line__ink" aria-hidden="true" role="presentation"></li>
             <li class="now">
               <h4>UFBA</h4>
               <p class="role">Bacharelado Interdisciplinar em Ciência e Tecnologia, ênfase em Computação</p>
@@ -447,6 +474,7 @@
   </div>
   <div class="wrap foot">
     <span>© 2026 Maicon Douglas</span>
+    <button class="link" type="button" data-motion-toggle aria-pressed="false"><span>Reduzir animações</span></button>
     <a class="link" href="#topo"><span>Voltar ao topo</span><svg class="i" aria-hidden="true"><use href="/icons.svg#up"/></svg></a>
   </div>
 </footer>
