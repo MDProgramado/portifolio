@@ -1,351 +1,568 @@
 <!doctype html>
-<!-- type: software
-     deal: hero centred, nav-centre, close-type, footer-statement, space, pill, initial
-     moments: liquid-type (footer close h2), pinned-chapters (#metodo)
-     effect: gradient-mesh (hero window) · grounds: bg-dots (#projetos), bg-band (#metodo) -->
-<html lang="pt-BR" data-type="software" data-radius="soft" data-ground="sky" data-buttons="pill" data-motion>
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Maicon Douglas: sistemas full-stack em Java e TypeScript</title>
-<meta name="description" content="Portfólio de Maicon Douglas: seis sistemas publicados em Spring Boot, Angular e Next.js, com código aberto e deploy próprio.">
+<title>Maicon Douglas — Desenvolvedor back-end Python &amp; Java</title>
+<meta name="description" content="Desenvolvedor back-end em Salvador: APIs em Python e Java, agentes de IA, testes e deploy. Disponível para estágio, remoto ou presencial.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Maicon Douglas: sistemas full-stack em Java e TypeScript">
-<meta property="og:description" content="Seis sistemas publicados em Spring Boot, Angular e Next.js, com código aberto e deploy próprio.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Maicon Douglas — Desenvolvedor back-end Python &amp; Java">
+<meta property="og:description" content="APIs e agentes de IA, do domínio ao deploy. Disponível para estágio, remoto ou em Salvador.">
 <meta property="og:url" content="__SITE_URL__/">
 <meta property="og:image" content="__SITE_URL__/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#0a0d14">
 <link rel="canonical" href="__SITE_URL__/">
-<meta name="site-kind" content="software">
-<meta name="page-type" content="software">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Reddit+Sans:wght@400..700&family=JetBrains+Mono:wght@400..500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/system.css">
-<link rel="stylesheet" href="/assets/ui/cards.css">
-<link rel="stylesheet" href="/assets/motion/motion.css">
-<link rel="stylesheet" href="/assets/backgrounds/backgrounds.css">
-<link rel="stylesheet" href="/assets/layout/layout.css">
-<link rel="stylesheet" href="/assets/icons/icon.css">
-<style>
-:root {
-  --p-bg: #0a0d14; --p-surface: #131824; --p-ink: #e9edf3; --p-muted: #8891a1;
-  --p-accent: #5ab9fc; --p-accent-ink: #0a0d14; --p-action: #5ab9fc; --p-action-ink: #0a0d14;
-  --p-inv-bg: #e9edf3; --p-inv-surface: #d7dbe1; --p-inv-ink: #0a0d14; --p-inv-muted: #54575f;
-  --p-inv-accent: #0a0d14; --p-inv-accent-ink: #e9edf3; --p-inv-action: #0a0d14; --p-inv-action-ink: #e9edf3;
-  --font-display: "Reddit Sans", system-ui, sans-serif;
-  --font-text: "Reddit Sans", system-ui, sans-serif;
-  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
-  --display-weight: 500;
-  --display-tracking: -0.03em;
-  --display-tracking-xl: -0.04em;
-}
-</style>
-<link rel="stylesheet" href="/assets/ui/base.css">
-<!-- page CSS: only what sits inside a visual and the kit lacks -->
-<style>
-  /* one app window: a real screenshot inside browser chrome */
-  .win {
-    display: flex; flex-direction: column; padding: 0; overflow: clip;
-    background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg);
-    box-shadow: 0 40px 80px -52px rgb(0 0 0 / .9);
-  }
-  .win__bar {
-    display: flex; align-items: center; gap: var(--s-2);
-    padding: 11px var(--s-4);
-    font: 500 13px/1 var(--font-mono); color: var(--muted); flex: none;
-  }
-  .hero__window .win__bar { border-bottom: 1px solid var(--line); }
-  .win__dots { display: inline-flex; gap: 6px; margin-right: var(--s-2); }
-  .win__dots i { width: 9px; height: 9px; border-radius: 50%; background: var(--line-strong); }
-  .win__bar b { color: var(--ink); font-weight: 500; }
-  .win__bar .sp { flex: 1; }
-  .win > img { display: block; width: 100%; height: auto; }
-  /* the hero's window keeps a dark fallback ground under the effect */
-  .hero--centred .hero__window { background: var(--p-surface); }
-  /* the wide showcase: the product whole, cut under the frame's foot */
-  .showcase { margin-top: var(--s-7); }
-  @media (max-width: 1279px) { .showcase { margin-top: var(--s-5); } }
-  /* the project cards' panels: one height for the group, a wide crop on a phone */
-  #projetos .panel, #codigo .panel { --p-h: 264px; }
-  @media (max-width: 1279px) { #projetos .panel, #codigo .panel { --p-h: 173px; } }
-  /* the showcase needs a second screen's room, on a desktop only */
-  @media (min-width: 1280px) { #obraflow { --h: 2; } }
-  /* the about photograph: the client's own portrait */
-  .sobre-shot { --ratio: 96%; }
-  /* liquid-type on the footer close headline: keep it to two lines so the close + links fit one screen */
-  .footer--statement .closing__cta .mo-lt__type,
-  .footer--statement .closing__cta .mo-lt__type h2,
-  .footer--statement .closing__cta h2.mo-lt__type {
-    font-size: clamp(40px, 5vw, 64px) !important;
-    line-height: 1.05 !important;
-    max-width: none !important;
-  }
-  /* pinned-chapters: hold = 0 so the metodo section stays one screen when live */
-  #metodo[data-moment="pinned-chapters"] { --mo-hold: 0 !important; }
-  /* footer closing: the logo starts on the page margin (SR-6) */
-  footer.closing > .wrap { padding-left: 0; padding-right: 0; }
-  footer.closing .nav__logo { margin-left: 0; padding-left: 0; }
-  /* hero + showcase win__bar: the name starts on the container's left line (SR-6) */
-  .hero__window .win__bar > b, .showcase .win__bar > b { margin-left: 0; padding-left: 0; }
-  .hero__window .win__dots, .showcase .win__dots { margin-right: 0; display: none; }
-</style>
-<!-- the hero's entrance: set before the first paint, after the stylesheets -->
-<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
-<script src="/assets/backgrounds/backgrounds.js"></script>
-<!-- moments: the guard, then the loader, its lib and the two dealt moments -->
-<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
-<link rel="modulepreload" href="/assets/moments/moments.js">
-<link rel="modulepreload" href="/assets/moments/lib.js">
-<link rel="modulepreload" href="/assets/moments/pinned-chapters/moment.js">
-<link rel="modulepreload" href="/assets/moments/liquid-type/moment.js">
+<meta name="theme-color" content="#0a0d14">
+<script type="module" src="/src/main.js"></script>
 </head>
 <body>
 
-<header class="nav nav--centre">
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="nav">
   <div class="wrap nav__bar">
-    <a class="skip-link" href="#top">Pular para o conteúdo</a>
-    <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">M</span>Maicon Douglas</a>
+    <a class="brand" href="#topo"><svg class="i" aria-hidden="true"><use href="/icons.svg#hex"/></svg>Maicon Douglas</a>
     <nav class="nav__links" aria-label="Principal">
-      <div class="nav__item">
-        <a class="nav__link" href="#projetos">Projetos <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        <div class="nav__menu">
-          <div class="wrap grid">
-            <div class="menu-col span-3">
-              <p class="t-label">Em produção</p>
-              <a href="https://obraflow-xi-liard.vercel.app" target="_blank" rel="noopener">ObraFlow<span>Pedidos com alçada</span></a>
-              <a href="https://controle-gastos-three-blond.vercel.app" target="_blank" rel="noopener">Controle Financeiro<span>Saldo ao centavo</span></a>
-              <a href="https://testflow-app-seven.vercel.app" target="_blank" rel="noopener">TaskFlow<span>Tarefas da fábrica</span></a>
-              <a href="https://cardapio-web-six.vercel.app" target="_blank" rel="noopener">Cardápio Web<span>Pedidos de pizzaria</span></a>
-            </div>
-            <div class="menu-col span-3">
-              <p class="t-label">No GitHub</p>
-              <a href="https://github.com/MDProgramado/agente_ia_whatsapp" target="_blank" rel="noopener">Agente de IA no WhatsApp<span>Prospeção automatizada</span></a>
-              <a href="https://github.com/MDProgramado/radar_ev" target="_blank" rel="noopener">Radar +EV<span>Apostas com valor positivo</span></a>
-            </div>
-            <a class="menu-card span-3 start-10" href="#projetos">
-              <div class="panel"><img class="frame__img" src="/assets/projetos/obraflow-tela-login.jpg" alt="Tela de login do ObraFlow" width="600" height="395" loading="lazy" data-source="client" data-subject="ObraFlow"></div>
-              <span class="t-card">Seis sistemas publicados</span>
-              <span class="t-small muted">Deploy e código aberto</span>
-            </a>
-          </div>
-        </div>
-      </div>
-      <div class="nav__item"><a class="nav__link" href="#metodo">Método</a></div>
-      <div class="nav__item"><a class="nav__link" href="#sobre">Sobre</a></div>
-      <div class="nav__item"><a class="nav__link" href="#contact">Contato</a></div>
+      <a href="#projetos">Projetos</a>
+      <a href="#como">Como eu construo</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
     </nav>
-    <div class="nav__actions">
-      <a class="nav__link" href="https://github.com/MDProgramado" target="_blank" rel="noopener">GitHub</a>
-      <a class="nav__link" href="#contact">Fale comigo</a>
+    <div class="nav__end">
+      <a class="icon-btn" href="https://github.com/MDProgramado" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true"><use href="/icons.svg#github"/></svg></a>
+      <a class="btn btn--secondary btn--sm" href="/cv-maicon-douglas.pdf" download>Baixar CV</a>
+      <button class="icon-btn nav__toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><svg class="i" aria-hidden="true"><use href="/icons.svg#menu"/></svg></button>
     </div>
-    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 5h10M2 11h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>
   </div>
 </header>
 
-<main id="top">
+<dialog class="menu" id="menu" aria-label="Menu">
+  <div class="menu__top">
+    <span class="brand"><svg class="i" aria-hidden="true"><use href="/icons.svg#hex"/></svg>Maicon Douglas</span>
+    <button class="icon-btn" type="button" data-close aria-label="Fechar menu"><svg class="i" aria-hidden="true"><use href="/icons.svg#close"/></svg></button>
+  </div>
+  <nav class="menu__links" aria-label="Menu">
+    <a href="#projetos">Projetos</a>
+    <a href="#como">Como eu construo</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <div class="menu__end">
+    <a class="btn btn--primary" href="/cv-maicon-douglas.pdf" download>Baixar CV</a>
+    <a class="icon-btn" href="https://github.com/MDProgramado" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true"><use href="/icons.svg#github"/></svg></a>
+    <a class="icon-btn" href="https://www.linkedin.com/in/maicon-douglas-1a4718351/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i" aria-hidden="true"><use href="/icons.svg#linkedin"/></svg></a>
+  </div>
+</dialog>
 
-  <!-- HERO (deal: centred) -->
-  <section class="hero hero--centred" data-enter aria-labelledby="hero-h">
-    <div class="wrap"><div class="hero-text">
-      <div class="hero__c">
-        <a class="pill" href="#projetos"><span>Portfólio</span><span class="muted">Seis sistemas publicados</span></a>
-        <h1 id="hero-h">6 sistemas publicados</h1>
-        <p class="hero__lead" style="color: var(--ink)">Back-end em Spring Boot, front-end em Angular e Next.js, com testes automatizados e deploy publicado.</p>
-        <div class="btn-row">
-          <a class="btn btn--primary" href="#projetos">Ver projetos<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
-          <a class="btn btn--secondary" href="#contact">Falar comigo</a>
-        </div>
-      </div>
-      <div class="hero__window" data-fx="gradient-mesh" data-fx-seed="17" role="img" aria-label="Tela de pedidos do ObraFlow, com a lista de pedidos de compra e o status de cada aprovação">
-        <div class="ly-piece" aria-hidden="true">
-          <div class="win">
-            <div class="win__bar" style="padding-left: 0"><b>ObraFlow</b> · Pedidos<span class="sp"></span><span>obraflow.app</span></div>
-            <img src="/assets/projetos/obraflow-tela-pedidos-lista-640.jpg" alt="" width="1366" height="900" fetchpriority="high" data-source="client" data-subject="ObraFlow">
-          </div>
-        </div>
-      </div>
-    </div></div>
-  </section>
+<main id="conteudo" tabindex="-1">
 
-  <!-- OBRAFLOW: the product, whole, big -->
-  <section class="section" id="obraflow" aria-labelledby="obraflow-h">
-    <div class="wrap">
-      <div class="grid grid--top">
-        <div class="span-5">
-          <div class="section-head">
-            <h2 id="obraflow-h">O ObraFlow inteiro em uma tela.</h2>
-          </div>
-        </div>
-        <div class="span-6 start-7">
-          <p class="t-lead">Cada pedido de compra segue a ordem de aprovação da obra e do valor total. Spring Boot 4 no back-end, Next.js 14 no front-end e 32 testes E2E com Playwright.</p>
-          <p style="margin-top: var(--s-5)"><a class="link" href="https://obraflow-xi-liard.vercel.app" target="_blank" rel="noopener">Ver o ObraFlow no ar</a></p>
+  <section class="hero" id="topo" aria-labelledby="hero-h">
+    <div class="wrap hero__grid">
+      <div class="hero__text">
+        <p class="pill">Disponível para estágio · remoto ou Salvador</p>
+        <p class="hero__who">Maicon Douglas — Desenvolvedor back-end</p>
+        <h1 id="hero-h">APIs e agentes de IA, do domínio ao deploy.</h1>
+        <p class="hero__lead">Python e Java no back-end, testes antes de subir e sistemas no ar. Estudo C&amp;T na UFBA e sou Tech Lead na TITAN.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#projetos">Ver projetos</a>
+          <a class="btn btn--secondary" href="/cv-maicon-douglas.pdf" download>Baixar CV</a>
+          <span class="icons">
+            <a class="icon-btn" href="https://github.com/MDProgramado" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i" aria-hidden="true"><use href="/icons.svg#github"/></svg></a>
+            <a class="icon-btn" href="https://www.linkedin.com/in/maicon-douglas-1a4718351/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i" aria-hidden="true"><use href="/icons.svg#linkedin"/></svg></a>
+          </span>
         </div>
       </div>
-      <div class="win showcase">
-        <div class="win__bar" style="padding-left: 0"><b>ObraFlow</b> · Pedido<span class="sp"></span><span>detalhe do pedido</span></div>
-        <img src="/assets/projetos/obraflow-tela-pedido-detalhe.jpg" alt="Detalhe de um pedido de compra no ObraFlow, com itens, valores e a alçada de aprovação" width="1280" height="977" loading="lazy" data-source="client" data-subject="ObraFlow">
-      </div>
+      <svg class="core" viewBox="20 90 600 530" aria-hidden="true" focusable="false"><path class="hx-link" d="M92 162 C110 250 150 290 205 318"/><path class="hx-link" d="M548 162 C530 250 490 290 435 318"/><path class="hx-link" d="M86 424 C110 412 120 404 138 396"/><path class="hx-link" d="M554 424 C530 412 520 404 502 396"/><path class="hx-link" d="M320 556 V530"/><g class="hx hx--adaptadores"><polygon class="hx-side hx-side--r" points="552,418 436,522.5 436,468.5 552,364"/><polygon class="hx-side hx-side--l" points="204,522.5 88,418 88,364 204,468.5"/><polygon class="hx-side hx-side--f" points="436,522.5 204,522.5 204,468.5 436,468.5"/><polygon class="hx-top" points="552,364 436,468.5 204,468.5 88,364 204,259.5 436,259.5"/><text class="hx-label" x="320" y="495.5" text-anchor="middle" dominant-baseline="central">ADAPTADORES</text></g><g class="hx hx--aplicacao"><polygon class="hx-side hx-side--r" points="478,350 399,421.2 399,343.2 478,272"/><polygon class="hx-side hx-side--l" points="241,421.2 162,350 162,272 241,343.2"/><polygon class="hx-side hx-side--f" points="399,421.2 241,421.2 241,343.2 399,343.2"/><polygon class="hx-top" points="478,272 399,343.2 241,343.2 162,272 241,200.8 399,200.8"/><text class="hx-label" x="320" y="382.2" text-anchor="middle" dominant-baseline="central">APLICAÇÃO</text></g><g class="hx hx--dominio"><polygon class="hx-side hx-side--r" points="406,258 363,296.7 363,200.7 406,162"/><polygon class="hx-side hx-side--l" points="277,296.7 234,258 234,162 277,200.7"/><polygon class="hx-side hx-side--f" points="363,296.7 277,296.7 277,200.7 363,200.7"/><polygon class="hx-top" points="406,162 363,200.7 277,200.7 234,162 277,123.3 363,123.3"/><text class="hx-label" x="320" y="248.7" text-anchor="middle" dominant-baseline="central">DOMÍNIO</text></g><g class="hx-port"><g class="hx hx--port"><polygon class="hx-side hx-side--r" points="116,150 104,160.8 104,150.8 116,140"/><polygon class="hx-side hx-side--l" points="80,160.8 68,150 68,140 80,150.8"/><polygon class="hx-side hx-side--f" points="104,160.8 80,160.8 80,150.8 104,150.8"/><polygon class="hx-top" points="116,140 104,150.8 80,150.8 68,140 80,129.2 104,129.2"/></g><text class="hx-portlabel" x="92" y="184" text-anchor="middle">IA</text></g><g class="hx-port"><g class="hx hx--port"><polygon class="hx-side hx-side--r" points="572,150 560,160.8 560,150.8 572,140"/><polygon class="hx-side hx-side--l" points="536,160.8 524,150 524,140 536,150.8"/><polygon class="hx-side hx-side--f" points="560,160.8 536,160.8 536,150.8 560,150.8"/><polygon class="hx-top" points="572,140 560,150.8 536,150.8 524,140 536,129.2 560,129.2"/></g><text class="hx-portlabel" x="548" y="184" text-anchor="middle">Fila</text></g><g class="hx-port"><g class="hx hx--port"><polygon class="hx-side hx-side--r" points="86,428 74,438.8 74,428.8 86,418"/><polygon class="hx-side hx-side--l" points="50,438.8 38,428 38,418 50,428.8"/><polygon class="hx-side hx-side--f" points="74,438.8 50,438.8 50,428.8 74,428.8"/><polygon class="hx-top" points="86,418 74,428.8 50,428.8 38,418 50,407.2 74,407.2"/></g><text class="hx-portlabel" x="62" y="462" text-anchor="middle">API</text></g><g class="hx-port"><g class="hx hx--port"><polygon class="hx-side hx-side--r" points="602,428 590,438.8 590,428.8 602,418"/><polygon class="hx-side hx-side--l" points="566,438.8 554,428 554,418 566,428.8"/><polygon class="hx-side hx-side--f" points="590,438.8 566,438.8 566,428.8 590,428.8"/><polygon class="hx-top" points="602,418 590,428.8 566,428.8 554,418 566,407.2 590,407.2"/></g><text class="hx-portlabel" x="578" y="462" text-anchor="middle">Banco</text></g><g class="hx-port"><g class="hx hx--port"><polygon class="hx-side hx-side--r" points="344,570 332,580.8 332,570.8 344,560"/><polygon class="hx-side hx-side--l" points="308,580.8 296,570 296,560 308,570.8"/><polygon class="hx-side hx-side--f" points="332,580.8 308,580.8 308,570.8 332,570.8"/><polygon class="hx-top" points="344,560 332,570.8 308,570.8 296,560 308,549.2 332,549.2"/></g><text class="hx-portlabel" x="320" y="604" text-anchor="middle">Deploy</text></g><circle class="hx-packet" cx="107" cy="226" r="3.5"/><circle class="hx-packet" cx="534" cy="220" r="3.5"/><circle class="hx-packet" cx="112" cy="411" r="3.5"/><circle class="hx-packet" cx="522" cy="409" r="3.5"/><circle class="hx-packet" cx="320" cy="543" r="3.5"/><circle class="hx-packet" cx="170" cy="297" r="3.5"/><circle class="hx-packet" cx="468" cy="299" r="3.5"/></svg>
     </div>
   </section>
 
-  <!-- PROJETOS: two sections of three cards, so every screen holds one group -->
-  <section class="section bg-dots" id="projetos" aria-labelledby="projetos-h">
+  <section class="stack" aria-label="Tecnologias">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="projetos-h">Gestão de negócios. Três sistemas no ar.</h2>
-      </div>
-      <div class="grid">
-        <a class="card card--row span-4" href="https://obraflow-xi-liard.vercel.app" target="_blank" rel="noopener">
-          <h3>ObraFlow</h3>
-          <p>Pedidos de compra com aprovação por alçada na construção civil. Spring Boot 4 e Next.js.</p>
-          <div class="panel panel--flush"><img class="frame__img" src="/assets/projetos/obraflow-tela-alcadas-simulador.jpg" alt="Simulador de alçadas do ObraFlow" width="600" height="395" loading="lazy" data-source="client" data-subject="ObraFlow"></div>
-        </a>
-        <a class="card card--row span-4" href="https://controle-gastos-three-blond.vercel.app" target="_blank" rel="noopener">
-          <h3>Controle Financeiro</h3>
-          <p>Entradas e saídas com saldo conferido ao centavo, por empresa. Java 21 e Next.js.</p>
-          <div class="panel panel--flush"><img class="frame__img" src="/assets/projetos/controle-gastos.jpg" alt="Tela de login do sistema de controle financeiro" width="600" height="375" loading="lazy" data-source="client" data-subject="Controle Financeiro"></div>
-        </a>
-        <a class="card card--row span-4" href="https://testflow-app-seven.vercel.app" target="_blank" rel="noopener">
-          <h3>TaskFlow</h3>
-          <p>Tarefas de produção e manutenção para a fábrica, com painel em gráficos. Angular 19.</p>
-          <div class="panel panel--flush"><img class="frame__img" src="/assets/projetos/testflow-print-homePage.jpg" alt="Página inicial do TaskFlow, gerenciador de tarefas de produção" width="600" height="235" loading="lazy" data-source="client" data-subject="TaskFlow"></div>
-        </a>
-      </div>
+      <ul>
+        <li><svg class="i" aria-hidden="true"><use href="/icons.svg#python"/></svg>Python</li>
+        <li><svg class="i" aria-hidden="true"><use href="/icons.svg#fastapi"/></svg>FastAPI</li>
+        <li><svg class="i" aria-hidden="true"><use href="/icons.svg#hex"/></svg>SQLAlchemy</li>
+        <li><svg class="i" aria-hidden="true"><use href="/icons.svg#java"/></svg>Java 21</li>
+        <li><svg class="i" aria-hidden="true"><use href="/icons.svg#spring"/></svg>Spring Boot</li>
+        <li><svg class="i" aria-hidden="true"><use href="/icons.svg#postgres"/></svg>PostgreSQL</li>
+        <li><svg class="i" aria-hidden="true"><use href="/icons.svg#hex"/></svg>pgvector</li>
+        <li><svg class="i" aria-hidden="true"><use href="/icons.svg#docker"/></svg>Docker</li>
+        <li><svg class="i" aria-hidden="true"><use href="/icons.svg#actions"/></svg>GitHub Actions</li>
+        <li><svg class="i" aria-hidden="true"><use href="/icons.svg#next"/></svg>Next.js</li>
+        <li><svg class="i" aria-hidden="true"><use href="/icons.svg#angular"/></svg>Angular</li>
+        <li><svg class="i" aria-hidden="true"><use href="/icons.svg#hex"/></svg>Playwright</li>
+        <li><svg class="i" aria-hidden="true"><use href="/icons.svg#mcp"/></svg>MCP</li>
+        <li><svg class="i" aria-hidden="true"><use href="/icons.svg#hex"/></svg>LLMs e RAG</li>
+      </ul>
     </div>
   </section>
 
-  <!-- CÓDIGO: the three open repositories -->
-  <section class="section" id="codigo" aria-labelledby="codigo-h">
+  <section class="section" id="como" aria-labelledby="como-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="codigo-h">Comércio e automação. Três repositórios abertos.</h2>
+        <h2 id="como-h">Como eu construo</h2>
+        <p>Começo pela regra de negócio. Banco, API e IA se encaixam em volta dela.</p>
       </div>
-      <div class="grid">
-        <a class="card card--row span-4" href="https://cardapio-web-six.vercel.app" target="_blank" rel="noopener">
-          <h3>Cardápio Web</h3>
-          <p>Cardápio digital e pedidos de pizzaria com carrinho e painel do lojista. Angular e Firebase.</p>
-          <div class="panel panel--flush"><img class="frame__img" src="/assets/projetos/cardapio-web.jpg" alt="Cardápio digital da Casa das Pizzas com botão de pedido" width="600" height="375" loading="lazy" data-source="client" data-subject="Cardápio Web"></div>
-        </a>
-        <a class="card card--row span-4" href="https://github.com/MDProgramado/agente_ia_whatsapp" target="_blank" rel="noopener">
-          <h3>Agente de IA no WhatsApp</h3>
-          <p>Automação de conversas de prospecção com fila e gate de envio. Node, Baileys e Postgres.</p>
-          <div class="panel panel--flush"><img class="frame__img" src="/assets/projetos/agente-ia-whatsapp.jpg" alt="Repositório do agente de IA no WhatsApp no GitHub" width="600" height="375" loading="lazy" data-source="client" data-subject="Agente de IA no WhatsApp"></div>
-        </a>
-        <a class="card card--row span-4" href="https://github.com/MDProgramado/radar_ev" target="_blank" rel="noopener">
-          <h3>Radar +EV</h3>
-          <p>Apostas com valor esperado positivo em escanteios e cartões, com alertas no Telegram. Python.</p>
-          <div class="panel panel--flush"><img class="frame__img" src="/assets/projetos/radar-ev.jpg" alt="Repositório do Radar +EV no GitHub" width="600" height="375" loading="lazy" data-source="client" data-subject="Radar +EV"></div>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- MÉTODO: pinned-chapters (deal: scroll, section) -->
-  <section class="section bg-band" id="metodo" data-moment="pinned-chapters" aria-labelledby="metodo-h">
-    <div class="wrap mo-pc__grid">
-      <div class="mo-pc__text span-12">
-        <h2 id="metodo-h">Como eu construo</h2>
-        <ol class="mo-pc__steps">
-          <li class="mo-pc__step">
-            <h3>Modelo o domínio primeiro</h3>
-            <p>As regras de negócio ficam no core, separadas de banco e interface. No ObraFlow isso virou arquitetura hexagonal.</p>
-            <figure class="mo-pc__visual"><img src="/assets/projetos/obraflow-tela-alcadas-regras-640.jpg" alt="Tela de regras de alçada do ObraFlow" loading="lazy" width="1366" height="900"></figure>
+      <div class="build__grid">
+        <div class="build__visual"><svg class="layers" viewBox="10 10 480 640" aria-hidden="true" focusable="false"><path class="hx-link" d="M170 70 V560"/><g class="layer" data-layer="1"><g class="hx hx--dominio"><polygon class="hx-side hx-side--r" points="310,560 240,623 240,593 310,530"/><polygon class="hx-side hx-side--l" points="100,623 30,560 30,530 100,593"/><polygon class="hx-side hx-side--f" points="240,623 100,623 100,593 240,593"/><polygon class="hx-top" points="310,530 240,593 100,593 30,530 100,467 240,467"/></g><path class="hx-leader" d="M312 545 H352"/><text class="hx-layerlabel" x="362" y="545" dominant-baseline="central"><tspan class="hx-layern">1</tspan><tspan dx="10">Domínio</tspan></text></g><g class="layer" data-layer="2"><g class="hx hx--plate"><polygon class="hx-side hx-side--r" points="310,452 240,515 240,485 310,422"/><polygon class="hx-side hx-side--l" points="100,515 30,452 30,422 100,485"/><polygon class="hx-side hx-side--f" points="240,515 100,515 100,485 240,485"/><polygon class="hx-top" points="310,422 240,485 100,485 30,422 100,359 240,359"/></g><path class="hx-leader" d="M312 437 H352"/><text class="hx-layerlabel" x="362" y="437" dominant-baseline="central"><tspan class="hx-layern">2</tspan><tspan dx="10">APIs</tspan></text></g><g class="layer" data-layer="3"><g class="hx hx--plate"><polygon class="hx-side hx-side--r" points="310,344 240,407 240,377 310,314"/><polygon class="hx-side hx-side--l" points="100,407 30,344 30,314 100,377"/><polygon class="hx-side hx-side--f" points="240,407 100,407 100,377 240,377"/><polygon class="hx-top" points="310,314 240,377 100,377 30,314 100,251 240,251"/></g><path class="hx-leader" d="M312 329 H352"/><text class="hx-layerlabel" x="362" y="329" dominant-baseline="central"><tspan class="hx-layern">3</tspan><tspan dx="10">Dados</tspan></text></g><g class="layer" data-layer="4"><g class="hx hx--plate"><polygon class="hx-side hx-side--r" points="310,236 240,299 240,269 310,206"/><polygon class="hx-side hx-side--l" points="100,299 30,236 30,206 100,269"/><polygon class="hx-side hx-side--f" points="240,299 100,299 100,269 240,269"/><polygon class="hx-top" points="310,206 240,269 100,269 30,206 100,143 240,143"/></g><path class="hx-leader" d="M312 221 H352"/><text class="hx-layerlabel" x="362" y="221" dominant-baseline="central"><tspan class="hx-layern">4</tspan><tspan dx="10">IA</tspan></text></g><g class="layer" data-layer="5"><g class="hx hx--plate"><polygon class="hx-side hx-side--r" points="310,128 240,191 240,161 310,98"/><polygon class="hx-side hx-side--l" points="100,191 30,128 30,98 100,161"/><polygon class="hx-side hx-side--f" points="240,191 100,191 100,161 240,161"/><polygon class="hx-top" points="310,98 240,161 100,161 30,98 100,35 240,35"/></g><path class="hx-leader" d="M312 113 H352"/><text class="hx-layerlabel" x="362" y="113" dominant-baseline="central"><tspan class="hx-layern">5</tspan><tspan dx="10">Entrega</tspan></text></g></svg></div>
+        <ol>
+          <li class="chapter">
+            <span class="chapter__n" aria-hidden="true">1</span>
+            <div>
+              <h3>Domínio primeiro</h3>
+              <p>As regras de negócio ficam no centro, separadas do banco e da interface. Dá para testar a regra sem subir nada.</p>
+              <a class="link" href="https://github.com/MDProgramado/obraflow" target="_blank" rel="noopener"><span>Alçadas de aprovação do ObraFlow</span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a>
+            </div>
           </li>
-          <li class="mo-pc__step">
-            <h3>Ligo API e interface</h3>
-            <p>Contrato em TypeScript entre Spring Boot e Next.js ou Angular, com validação dos dois lados.</p>
-            <figure class="mo-pc__visual"><img src="/assets/projetos/obraflow-tela-pedido-novo-640.jpg" alt="Formulário de novo pedido do ObraFlow" loading="lazy" width="1451" height="1124"></figure>
+          <li class="chapter">
+            <span class="chapter__n" aria-hidden="true">2</span>
+            <div>
+              <h3>APIs com contrato</h3>
+              <p>FastAPI com Pydantic ou Spring Boot com Bean Validation. O que entra errado é recusado na porta, com um erro claro.</p>
+              <a class="link" href="https://github.com/MDProgramado/controle_gastos-" target="_blank" rel="noopener"><span>API do Controle Financeiro</span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a>
+            </div>
           </li>
-          <li class="mo-pc__step">
-            <h3>Entrego testado e na nuvem</h3>
-            <p>Testes automatizados rodam antes do deploy; o aplicativo sobe na Vercel e no Render.</p>
-            <figure class="mo-pc__visual"><img src="/assets/projetos/obraflow-tela-mobile-lista-640.jpg" alt="Lista de pedidos do ObraFlow em um celular" loading="lazy" width="1170" height="1992"></figure>
+          <li class="chapter">
+            <span class="chapter__n" aria-hidden="true">3</span>
+            <div>
+              <h3>Dados que fecham</h3>
+              <p>PostgreSQL com migrações versionadas e dinheiro em <span translate="no">NUMERIC(14,2)</span>, nunca em ponto flutuante. O saldo bate ao centavo.</p>
+              <a class="link" href="https://github.com/MDProgramado/controle_gastos-/blob/main/ARCHITECTURE.md" target="_blank" rel="noopener"><span>Arquitetura do Controle Financeiro</span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a>
+            </div>
+          </li>
+          <li class="chapter">
+            <span class="chapter__n" aria-hidden="true">4</span>
+            <div>
+              <h3>IA no back-end</h3>
+              <p>O modelo escreve e sugere. Quem decide preço, número e envio é o código, com agentes assíncronos, MCP e RAG.</p>
+              <a class="link" href="https://github.com/MDProgramado/agente-marketing-ia" target="_blank" rel="noopener"><span>Agente de marketing em Python</span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a>
+            </div>
+          </li>
+          <li class="chapter">
+            <span class="chapter__n" aria-hidden="true">5</span>
+            <div>
+              <h3>Entrega testada</h3>
+              <p>pytest, JUnit e Playwright antes do deploy. GitHub Actions confere cada push; Docker, Render e Vercel colocam no ar.</p>
+              <a class="link" href="https://github.com/MDProgramado/agente-marketing-ia/actions" target="_blank" rel="noopener"><span>Execuções da CI do agente</span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a>
+            </div>
           </li>
         </ol>
       </div>
-      <div class="mo-pc__visuals frame"></div>
     </div>
   </section>
 
-  <!-- SOBRE: split, the client's own photograph -->
-  <section class="section" id="sobre" aria-labelledby="sobre-h">
-    <div class="wrap grid grid--top">
-      <div class="span-5">
-        <div class="section-head">
-          <h2 id="sobre-h">Do back-end ao front-end</h2>
-        </div>
-        <p class="t-lead">Trabalho com Java e Spring Boot por trás das APIs e Angular ou Next.js na interface. Cada projeto deste portfólio foi construído por mim, do primeiro commit ao deploy.</p>
-        <ul class="rows" style="margin-top: var(--s-5)">
-          <li><span class="rows__name">Java 21 e Spring Boot</span><span class="rows__value">APIs</span></li>
-          <li><span class="rows__name">Angular 19 e Next.js</span><span class="rows__value">Interfaces</span></li>
-          <li><span class="rows__name">PostgreSQL e Docker</span><span class="rows__value">Dados</span></li>
-        </ul>
-        <p style="margin-top: var(--s-5)"><a class="link" href="https://github.com/MDProgramado" target="_blank" rel="noopener">Ver meu GitHub</a></p>
+  <section class="section" id="projetos" aria-labelledby="projetos-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="projetos-h">Cinco projetos, do problema à prova</h2>
+        <p>O que precisava ser resolvido, o que eu fiz e onde dá para conferir.</p>
       </div>
-      <div class="frame frame--split frame--photo sobre-shot span-6 start-7">
-        <img class="frame__img" src="/assets/foto-de-perfil.jpg" alt="Maicon Douglas" width="700" height="700" loading="lazy" data-source="client" data-subject="retrato de Maicon Douglas">
+      <div class="cases">
+
+        <article class="case" id="agente-marketing" data-port="IA">
+          <div>
+            <h3>Agente de Marketing com IA</h3>
+            <p class="case__problem">Achar promoção de verdade e publicar no grupo certo é repetitivo e fácil de errar.</p>
+            <ul class="case__done">
+              <li><svg class="i" aria-hidden="true"><use href="/icons.svg#check"/></svg>Separei a decisão da IA: regras em código escolhem oferta, preço e link. O modelo só escreve a frase.</li>
+              <li><svg class="i" aria-hidden="true"><use href="/icons.svg#check"/></svg>Criei um histórico próprio de preços, e só vira promoção a queda real de pelo menos 10%.</li>
+              <li><svg class="i" aria-hidden="true"><use href="/icons.svg#check"/></svg>Impedi que um post saia duas vezes, mesmo se o processo cair no meio do envio.</li>
+            </ul>
+            <ul class="chips" aria-label="Tecnologias"><li>Python 3.12</li><li>FastAPI</li><li>SQLAlchemy</li><li>MCP</li><li>Docker</li><li>GitHub Actions</li></ul>
+            <div class="case__proof">
+              <p><strong>750 testes</strong> em pytest, rodando a cada push</p>
+              <p><strong>Servidor MCP</strong> com 6 ferramentas auditadas</p>
+            </div>
+            <div class="case__links">
+              <button class="btn btn--secondary btn--sm" type="button" data-dialog="d-marketing" aria-haspopup="dialog">Detalhes<span class="sr-only"> do Agente de Marketing com IA</span></button>
+              <a class="link" href="https://github.com/MDProgramado/agente-marketing-ia" target="_blank" rel="noopener"><span>Código</span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a>
+            </div>
+          </div>
+          <div class="case__visual"><svg class="diagram" viewBox="0 0 540 416" role="img" aria-label="Arquitetura: Shopee, Mercado Livre e canal de cupons alimentam o agente; o LLM só escreve a frase; o agente grava no banco e publica no Telegram e no WhatsApp; o servidor MCP e o painel FastAPI operam sobre o banco."><defs><marker id="dg-arrow-1" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path class="dg-head" d="M1 1 7 4 1 7"/></marker></defs>
+<path class="dg-edge" d="M148 92 C176 92 178 148 198 158" marker-end="url(#dg-arrow-1)"/><path class="dg-edge" d="M148 176 H196" marker-end="url(#dg-arrow-1)"/><path class="dg-edge" d="M148 260 C176 260 178 206 198 194" marker-end="url(#dg-arrow-1)"/><path class="dg-edge" d="M270 70 V120" marker-end="url(#dg-arrow-1)"/><path class="dg-edge" d="M342 160 C366 150 366 134 388 134" marker-end="url(#dg-arrow-1)"/><path class="dg-edge" d="M342 192 C366 202 366 218 388 218" marker-end="url(#dg-arrow-1)"/><path class="dg-edge" d="M270 230 V286" marker-end="url(#dg-arrow-1)"/><path class="dg-edge" d="M148 376 C190 376 206 364 218 340" marker-end="url(#dg-arrow-1)"/><path class="dg-edge" d="M392 376 C350 376 334 364 322 340" marker-end="url(#dg-arrow-1)"/>
+<g class="dg-node "><rect x="8" y="66" width="140" height="52" rx="10"/><text x="78" y="92" text-anchor="middle" dominant-baseline="central">Shopee</text></g><g class="dg-node "><rect x="8" y="150" width="140" height="52" rx="10"/><text x="78" y="176" text-anchor="middle" dominant-baseline="central">Mercado Livre</text></g><g class="dg-node "><rect x="8" y="234" width="140" height="52" rx="10"/><text x="78" y="260" text-anchor="middle" dominant-baseline="central">Cupons</text></g><g class="dg-node "><rect x="200" y="18" width="140" height="52" rx="10"/><text x="270" y="44" text-anchor="middle" dominant-baseline="central">LLM: a frase</text></g><g class="dg-node dg-node--key"><rect x="198" y="122" width="144" height="108" rx="10"/><text x="270" y="176" text-anchor="middle" dominant-baseline="central">Agente Python</text></g><g class="dg-node "><rect x="200" y="288" width="140" height="52" rx="10"/><text x="270" y="314" text-anchor="middle" dominant-baseline="central">SQLite</text></g><g class="dg-node "><rect x="392" y="108" width="140" height="52" rx="10"/><text x="462" y="134" text-anchor="middle" dominant-baseline="central">Telegram</text></g><g class="dg-node "><rect x="392" y="192" width="140" height="52" rx="10"/><text x="462" y="218" text-anchor="middle" dominant-baseline="central">WhatsApp</text></g><g class="dg-node "><rect x="8" y="350" width="140" height="52" rx="10"/><text x="78" y="376" text-anchor="middle" dominant-baseline="central">Servidor MCP</text></g><g class="dg-node "><rect x="392" y="350" width="140" height="52" rx="10"/><text x="462" y="376" text-anchor="middle" dominant-baseline="central">Painel FastAPI</text></g></svg></div>
+        </article>
+
+        <article class="case" id="controle-financeiro" data-port="Banco">
+          <div>
+            <h3>Controle Financeiro</h3>
+            <p class="case__problem">Saber para onde foi o dinheiro, com números que batem ao centavo.</p>
+            <ul class="case__done">
+              <li><svg class="i" aria-hidden="true"><use href="/icons.svg#check"/></svg>Tratei dinheiro com precisão decimal da tela ao banco, e lote que grava tudo ou nada.</li>
+              <li><svg class="i" aria-hidden="true"><use href="/icons.svg#check"/></svg>Isolei os dados por empresa e usuário a partir do login, com testes de arquitetura vigiando a regra.</li>
+              <li><svg class="i" aria-hidden="true"><use href="/icons.svg#check"/></svg>Montei um assistente com RAG sobre 3.142 trechos: a IA explica, e os números vêm do SQL.</li>
+            </ul>
+            <ul class="chips" aria-label="Tecnologias"><li>Java 21</li><li>Spring Boot 4</li><li>Spring AI</li><li>pgvector</li><li>Next.js 16</li><li>WhatsApp API</li></ul>
+            <div class="case__proof">
+              <p><strong>743 testes</strong> na API e 155 no front-end</p>
+              <p><strong>95% de acerto</strong> da IA em uma avaliação de 40 casos</p>
+            </div>
+            <div class="case__links">
+              <button class="btn btn--secondary btn--sm" type="button" data-dialog="d-financeiro" aria-haspopup="dialog">Detalhes<span class="sr-only"> do Controle Financeiro</span></button>
+              <a class="link" href="https://controle-gastos-three-blond.vercel.app" target="_blank" rel="noopener"><span>Ver no ar</span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a>
+              <a class="link" href="https://github.com/MDProgramado/controle_gastos-" target="_blank" rel="noopener"><span>Código</span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a>
+            </div>
+          </div>
+          <div class="case__visual">
+            <div class="reel">
+              <video src="/videos/controle-financeiro.mp4" poster="/videos/controle-financeiro.webp" width="340" height="604" preload="none" muted loop playsinline aria-label="Apresentação do Controle Financeiro: resumo do mês, gastos por categoria, importação de PDF e assistente"></video>
+              <button class="reel__btn" type="button"><svg class="i" aria-hidden="true"><use href="/icons.svg#play"/></svg><span data-label>Assistir</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" id="obraflow" data-port="API">
+          <div>
+            <h3>ObraFlow</h3>
+            <p class="case__problem">Na construção civil, cada compra precisa da aprovação da pessoa certa, na ordem certa.</p>
+            <ul class="case__done">
+              <li><svg class="i" aria-hidden="true"><use href="/icons.svg#check"/></svg>Isolei a regra de alçada no domínio, sem depender de banco nem de HTTP.</li>
+              <li><svg class="i" aria-hidden="true"><use href="/icons.svg#check"/></svg>Gravei a cadeia de aprovadores junto com o pedido, em uma única transação.</li>
+              <li><svg class="i" aria-hidden="true"><use href="/icons.svg#check"/></svg>Bloqueei decisões fora de ordem e faixas de valor que se sobrepõem.</li>
+            </ul>
+            <ul class="chips" aria-label="Tecnologias"><li>Java</li><li>Spring Boot 4</li><li>PostgreSQL</li><li>Flyway</li><li>Next.js 14</li><li>Playwright</li></ul>
+            <div class="case__proof">
+              <p><strong>151 testes</strong> em JUnit e 32 de ponta a ponta com Playwright</p>
+              <p><strong>Arquitetura hexagonal</strong> com portas e adaptadores</p>
+            </div>
+            <div class="case__links">
+              <button class="btn btn--secondary btn--sm" type="button" data-dialog="d-obraflow" aria-haspopup="dialog">Detalhes<span class="sr-only"> do ObraFlow</span></button>
+              <a class="link" href="https://obraflow-xi-liard.vercel.app" target="_blank" rel="noopener"><span>Ver no ar</span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a>
+              <a class="link" href="https://github.com/MDProgramado/obraflow" target="_blank" rel="noopener"><span>Código</span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a>
+            </div>
+          </div>
+          <div class="case__visual">
+            <div class="window">
+              <div class="window__bar" aria-hidden="true">obraflow / pedidos</div>
+              <picture>
+                <source type="image/avif" srcset="/projetos/obraflow-pedidos-720.avif 720w, /projetos/obraflow-pedidos-1366.avif 1366w" sizes="(min-width: 1000px) 780px, 90vw">
+                <img src="/projetos/obraflow-pedidos-1366.webp" srcset="/projetos/obraflow-pedidos-720.webp 720w, /projetos/obraflow-pedidos-1366.webp 1366w" sizes="(min-width: 1000px) 780px, 90vw" width="1366" height="820" loading="lazy" alt="Lista de pedidos de compra do ObraFlow, com valor, situação e etapa de aprovação de cada um">
+              </picture>
+            </div>
+          </div>
+        </article>
+
+        <article class="case" id="agente-whatsapp" data-port="Fila">
+          <div>
+            <h3>Agente de IA no WhatsApp</h3>
+            <p class="case__problem">Prospectar empresas pelo WhatsApp sem deixar a IA prometer o que não deve.</p>
+            <ul class="case__done">
+              <li><svg class="i" aria-hidden="true"><use href="/icons.svg#check"/></svg>Coloquei um filtro de 15 regras entre a IA e o envio. Preço e reunião vão para uma pessoa.</li>
+              <li><svg class="i" aria-hidden="true"><use href="/icons.svg#check"/></svg>Concentrei o envio em um único arquivo, e um teste falha se outro tentar mandar mensagem.</li>
+              <li><svg class="i" aria-hidden="true"><use href="/icons.svg#check"/></svg>Fiz a fila no próprio PostgreSQL, para duas instâncias nunca pegarem a mesma mensagem.</li>
+            </ul>
+            <ul class="chips" aria-label="Tecnologias"><li>TypeScript</li><li>Node.js</li><li>PostgreSQL</li><li>Drizzle</li><li>AI SDK</li><li>Baileys</li></ul>
+            <div class="case__proof">
+              <p><strong>Mais de 430 testes</strong> com Vitest</p>
+              <p><strong>15 decisões de arquitetura</strong> registradas em ADRs</p>
+            </div>
+            <div class="case__links">
+              <button class="btn btn--secondary btn--sm" type="button" data-dialog="d-whatsapp" aria-haspopup="dialog">Detalhes<span class="sr-only"> do Agente de IA no WhatsApp</span></button>
+              <a class="link" href="https://github.com/MDProgramado/agente_ia_whatsapp" target="_blank" rel="noopener"><span>Código</span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a>
+            </div>
+          </div>
+          <div class="case__visual"><svg class="diagram" viewBox="0 0 540 416" role="img" aria-label="Arquitetura: a mensagem chega pelo WhatsApp, passa pelo Baileys e o LLM escreve um rascunho; um filtro de 15 regras decide entre chamar uma pessoa ou mandar para a fila no Postgres, de onde um único ponto envia a resposta."><defs><marker id="dg-arrow-2" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path class="dg-head" d="M1 1 7 4 1 7"/></marker></defs>
+<path class="dg-edge" d="M148 50 H196" marker-end="url(#dg-arrow-2)"/><path class="dg-edge" d="M342 50 H388" marker-end="url(#dg-arrow-2)"/><path class="dg-edge" d="M462 78 V158" marker-end="url(#dg-arrow-2)"/><path class="dg-edge" d="M196 208 H152" marker-end="url(#dg-arrow-2)"/><path class="dg-edge" d="M462 254 V336" marker-end="url(#dg-arrow-2)"/><path class="dg-edge" d="M388 364 H346" marker-end="url(#dg-arrow-2)"/><path class="dg-edge" d="M196 366 H152" marker-end="url(#dg-arrow-2)"/>
+<g class="dg-node "><rect x="8" y="22" width="140" height="56" rx="10"/><text x="78" y="50" text-anchor="middle" dominant-baseline="central">WhatsApp</text></g><g class="dg-node "><rect x="200" y="22" width="140" height="56" rx="10"/><text x="270" y="50" text-anchor="middle" dominant-baseline="central">Baileys</text></g><g class="dg-node "><rect x="392" y="22" width="140" height="56" rx="10"/><text x="462" y="50" text-anchor="middle" dominant-baseline="central">LLM: rascunho</text></g><g class="dg-node dg-node--key"><rect x="200" y="162" width="332" height="92" rx="10"/><text x="366" y="208" text-anchor="middle" dominant-baseline="central">Filtro de 15 regras</text></g><g class="dg-node "><rect x="8" y="180" width="140" height="56" rx="10"/><text x="78" y="208" text-anchor="middle" dominant-baseline="central">Pessoa assume</text></g><g class="dg-node "><rect x="392" y="338" width="140" height="56" rx="10"/><text x="462" y="366" text-anchor="middle" dominant-baseline="central">Fila no Postgres</text></g><g class="dg-node "><rect x="200" y="338" width="140" height="56" rx="10"/><text x="270" y="366" text-anchor="middle" dominant-baseline="central">Envio único</text></g><g class="dg-node "><rect x="8" y="338" width="140" height="56" rx="10"/><text x="78" y="366" text-anchor="middle" dominant-baseline="central">WhatsApp</text></g></svg></div>
+        </article>
+
+        <article class="case" id="hefoglass" data-port="IA">
+          <div>
+            <h3>HefoGlass</h3>
+            <p class="case__problem">Na vidraçaria, o orçamento é feito à mão e se perde entre medida, compra e cobrança.</p>
+            <ul class="case__done">
+              <li><svg class="i" aria-hidden="true"><use href="/icons.svg#check"/></svg>Transformei uma frase como “janela de correr 2,50 x 2,40” em orçamento com itens e valores.</li>
+              <li><svg class="i" aria-hidden="true"><use href="/icons.svg#check"/></svg>Limitei a IA a sugerir: preço cadastrado nunca é trocado, e toda sugestão pede revisão.</li>
+              <li><svg class="i" aria-hidden="true"><use href="/icons.svg#check"/></svg>Liguei o orçamento à lista de compras, à agenda da equipe e à cobrança por WhatsApp.</li>
+            </ul>
+            <ul class="chips" aria-label="Tecnologias"><li>TypeScript</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>Redis</li><li>React</li></ul>
+            <div class="case__proof">
+              <p><strong>Mais de 500 testes</strong> no back-end com Jest</p>
+              <p><strong>App instalável (PWA)</strong> com foto e assinatura na entrega</p>
+            </div>
+            <div class="case__links">
+              <button class="btn btn--secondary btn--sm" type="button" data-dialog="d-hefoglass" aria-haspopup="dialog">Detalhes<span class="sr-only"> do HefoGlass</span></button>
+              <span class="case__note">Em desenvolvimento, código privado</span>
+            </div>
+          </div>
+          <div class="case__visual">
+            <div class="reel">
+              <video src="/videos/hefoglass.mp4" poster="/videos/hefoglass.webp" width="436" height="776" preload="none" muted loop playsinline aria-label="Apresentação do HefoGlass: orçamento com IA, PDF para o cliente, lista de compras, agenda e cobrança"></video>
+              <button class="reel__btn" type="button"><svg class="i" aria-hidden="true"><use href="/icons.svg#play"/></svg><span data-label>Assistir</span></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="mais" aria-labelledby="mais-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="mais-h">Mais projetos</h2></div>
+      <div class="filters" role="group" aria-label="Filtrar por linguagem">
+        <button type="button" data-filter="todos" aria-pressed="true">Todos</button>
+        <button type="button" data-filter="python" aria-pressed="false">Python</button>
+        <button type="button" data-filter="java" aria-pressed="false">Java</button>
+        <button type="button" data-filter="typescript" aria-pressed="false">TypeScript</button>
+      </div>
+      <p class="sr-only" id="filter-status" role="status"></p>
+      <ul class="more">
+        <li class="card" data-stack="python">
+          <h3>Radar +EV</h3>
+          <p>Modelo de Poisson que estima probabilidades em estatísticas de futebol e avisa no Telegram.</p>
+          <ul class="chips" aria-label="Tecnologias"><li>Python</li><li>SciPy</li><li>pytest</li></ul>
+          <div class="card__links"><a class="link" href="https://github.com/MDProgramado/radar_ev" target="_blank" rel="noopener"><span>Código<span class="sr-only"> do Radar +EV</span></span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a></div>
+        </li>
+        <li class="card" data-stack="java">
+          <h3>Pizzaria Server</h3>
+          <p>Domínio de pedidos, receitas e estoque em Java multi-módulo. Em construção.</p>
+          <ul class="chips" aria-label="Tecnologias"><li>Java</li><li>Maven</li></ul>
+          <div class="card__links"><a class="link" href="https://github.com/MDProgramado/pizzaria-server" target="_blank" rel="noopener"><span>Código<span class="sr-only"> do Pizzaria Server</span></span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a></div>
+        </li>
+        <li class="card" data-stack="typescript">
+          <h3>TaskFlow</h3>
+          <p>Tarefas de produção e manutenção para a fábrica, com painel de gráficos. Projeto final do Ford Enter.</p>
+          <ul class="chips" aria-label="Tecnologias"><li>Angular 19</li><li>Chart.js</li></ul>
+          <div class="card__links"><a class="link" href="https://testflow-app-seven.vercel.app" target="_blank" rel="noopener"><span>Ver no ar<span class="sr-only">: TaskFlow</span></span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a><a class="link" href="https://github.com/MDProgramado/testflow-app" target="_blank" rel="noopener"><span>Código<span class="sr-only"> do TaskFlow</span></span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a></div>
+        </li>
+        <li class="card" data-stack="python">
+          <h3>App de Relatórios</h3>
+          <p>Monta relatórios fotográficos em Excel e PowerPoint a partir das imagens enviadas.</p>
+          <ul class="chips" aria-label="Tecnologias"><li>Python</li><li>Flask</li></ul>
+          <div class="card__links"><a class="link" href="https://github.com/MDProgramado/relatorio_app" target="_blank" rel="noopener"><span>Código<span class="sr-only"> do App de Relatórios</span></span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a></div>
+        </li>
+        <li class="card" data-stack="typescript">
+          <h3>Cardápio Web</h3>
+          <p>Cardápio digital de pizzaria com carrinho, pedidos e login.</p>
+          <ul class="chips" aria-label="Tecnologias"><li>Angular 19</li><li>Firebase</li></ul>
+          <div class="card__links"><a class="link" href="https://cardapio-web-six.vercel.app" target="_blank" rel="noopener"><span>Ver no ar<span class="sr-only">: Cardápio Web</span></span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a><a class="link" href="https://github.com/MDProgramado/cardapio_web" target="_blank" rel="noopener"><span>Código<span class="sr-only"> do Cardápio Web</span></span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a></div>
+        </li>
+        <li class="card" data-stack="python">
+          <h3>Gerador de Certificados</h3>
+          <p>Lê a planilha de um evento e gera um PDF por participante, com editor visual do modelo.</p>
+          <ul class="chips" aria-label="Tecnologias"><li>Python</li><li>Tkinter</li></ul>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="experiencia" aria-labelledby="exp-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="exp-h">Experiência e formação</h2></div>
+      <div class="time">
+        <div>
+          <h3>Trabalho</h3>
+          <ol class="line">
+            <li class="now">
+              <h4>TITAN – Empresa Júnior UFBA</h4>
+              <p class="role">Tech Lead e Gerente da Diretoria de Desenvolvimento</p>
+              <p class="when">out/2025 – atual</p>
+              <ul>
+                <li>Cuido da gestão de pessoas, projetos e entregas da diretoria.</li>
+                <li>Acompanho as metas estratégicas, táticas e operacionais, e respondo por elas serem cumpridas.</li>
+                <li>Construí a plataforma NeoTributarIA em React e Next.js, da arquitetura à integração com as APIs.</li>
+              </ul>
+            </li>
+            <li>
+              <h4>Solução Financeira</h4>
+              <p class="role">Analista de Sistemas (estágio)</p>
+              <p class="when">set/2025 – jan/2026</p>
+              <ul>
+                <li>Escrevi consultas SQL em MySQL e corrigi falhas em sistemas corporativos legados.</li>
+              </ul>
+            </li>
+            <li>
+              <h4>Mservice</h4>
+              <p class="role">Jovem Aprendiz em desenvolvimento</p>
+              <p class="when">mai/2024 – ago/2025</p>
+              <ul>
+                <li>Desenvolvi painéis internos e integrei processos por API.</li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+        <div>
+          <h3>Estudo</h3>
+          <ol class="line">
+            <li class="now">
+              <h4>UFBA</h4>
+              <p class="role">Bacharelado Interdisciplinar em Ciência e Tecnologia, ênfase em Computação</p>
+              <p class="when">5º período · conclusão prevista para dez/2028</p>
+            </li>
+            <li class="now">
+              <h4>SENAI Dendezeiros</h4>
+              <p class="role">Técnico em Desenvolvimento de Sistemas</p>
+              <p class="when">4º período · conclusão prevista para jul/2027</p>
+            </li>
+            <li>
+              <h4>SENAI CIMATEC</h4>
+              <p class="role">Programador Front-End, projeto Ford Enter (300 h)</p>
+              <p class="when">concluído em mai/2025</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="sobre" aria-labelledby="sobre-h">
+    <div class="wrap about">
+      <div class="about__photo">
+        <img src="/maicon-560.webp" srcset="/maicon-400.webp 400w, /maicon-560.webp 560w" sizes="(min-width: 900px) 480px, 400px" width="560" height="700" loading="lazy" alt="Maicon Douglas">
+      </div>
+      <div class="about__text">
+        <h2 id="sobre-h">Gosto do que roda por trás da tela</h2>
+        <p>Sou Maicon, de Salvador. Me interesso por APIs, automações e agentes de IA que tiram uma tarefa chata da mão de alguém.</p>
+        <p>Começo pela regra de negócio, escrevo os testes e só considero pronto quando está no ar. Com IA faço igual: deixo o modelo sugerir e mantenho a decisão no código.</p>
+        <p>Procuro um estágio em back-end com Python e IA, remoto ou em Salvador.</p>
+        <dl class="facts">
+          <div><dt>Base</dt><dd>Salvador, BA</dd></div>
+          <div><dt>Foco</dt><dd>Back-end Python e IA</dd></div>
+          <div><dt>Hoje</dt><dd>Tech Lead na TITAN, estudando na UFBA e no SENAI</dd></div>
+        </dl>
       </div>
     </div>
   </section>
 
 </main>
 
-<!-- FOOTER: close-type on the lit ground, liquid-type on the close's headline -->
-<footer class="footer closing footer--statement" id="contact" aria-labelledby="close-h">
-  <div class="wrap">
-    <div class="closing__cta close--type">
-      <div class="section-head">
-        <h2 id="close-h" class="mo-lt__type" data-moment="liquid-type">Fale comigo sobre o seu projeto</h2>
-        <p>Todo o código está no GitHub; a conversa começa pelo LinkedIn.</p>
-      </div>
-      <a class="btn btn--primary btn--xl btn--wide" href="https://www.linkedin.com/in/maicon-douglas-1a4718351/" target="_blank" rel="noopener">Fale comigo<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
-    </div>
-    <div class="closing__links">
-      <div class="grid">
-        <div class="span-4 stack-4">
-          <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">M</span>Maicon Douglas</a>
-          <p class="footer__lede">Sistemas web em Java e TypeScript, com código aberto e deploy próprio.</p>
-        </div>
-        <div class="span-2 footer__col"><h3>Projetos</h3><ul>
-          <li><a href="https://obraflow-xi-liard.vercel.app" target="_blank" rel="noopener">ObraFlow</a></li>
-          <li><a href="https://controle-gastos-three-blond.vercel.app" target="_blank" rel="noopener">Controle Financeiro</a></li>
-          <li><a href="https://testflow-app-seven.vercel.app" target="_blank" rel="noopener">TaskFlow</a></li>
-          <li><a href="https://cardapio-web-six.vercel.app" target="_blank" rel="noopener">Cardápio Web</a></li>
-        </ul></div>
-        <div class="span-2 footer__col"><h3>Código</h3><ul>
-          <li><a href="https://github.com/MDProgramado/agente_ia_whatsapp" target="_blank" rel="noopener">Agente de IA</a></li>
-          <li><a href="https://github.com/MDProgramado/radar_ev" target="_blank" rel="noopener">Radar +EV</a></li>
-          <li><a href="https://github.com/MDProgramado" target="_blank" rel="noopener">GitHub</a></li>
-        </ul></div>
-        <div class="span-2 footer__col"><h3>Página</h3><ul>
-          <li><a href="#projetos">Projetos</a></li>
-          <li><a href="#metodo">Método</a></li>
-          <li><a href="#sobre">Sobre</a></li>
-        </ul></div>
-        <div class="span-2 footer__col"><h3>Contato</h3><ul>
-          <li><a href="https://www.linkedin.com/in/maicon-douglas-1a4718351/" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://github.com/MDProgramado" target="_blank" rel="noopener">GitHub</a></li>
-        </ul></div>
-      </div>
-      <div class="footer__legal">
-        <span>&copy; 2026 Maicon Douglas</span>
-        <div class="socials">
-          <a href="https://github.com/MDProgramado" target="_blank" rel="noopener" aria-label="GitHub"><img class="ic ic-20" src="/assets/icons/github.svg" alt="" width="20" height="20" loading="lazy"></a>
-          <a href="https://www.linkedin.com/in/maicon-douglas-1a4718351/" target="_blank" rel="noopener" aria-label="LinkedIn"><img class="ic ic-20" src="/assets/icons/linkedin.svg" alt="" width="20" height="20" loading="lazy"></a>
-        </div>
+<footer class="contact" id="contato" aria-labelledby="contato-h">
+  <div class="wrap section">
+    <h2 id="contato-h">Vamos conversar?</h2>
+    <p class="contact__lead">Se a vaga é de back-end, Python ou IA, me escreva. Clique para copiar meu e-mail.</p>
+    <div class="contact__row">
+      <button class="btn btn--primary copy" type="button" data-copy="maicondouglas_071@outlook.com"><svg class="i" aria-hidden="true"><use href="/icons.svg#copy"/></svg><span data-label>maicondouglas_071@outlook.com</span></button>
+      <span class="sr-only" id="copy-status" aria-live="polite"></span>
+      <div class="contact__links">
+        <a class="link" href="https://www.linkedin.com/in/maicon-douglas-1a4718351/" target="_blank" rel="noopener"><span>LinkedIn</span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a>
+        <a class="link" href="https://github.com/MDProgramado" target="_blank" rel="noopener"><span>GitHub</span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a>
+        <a class="link" href="/cv-maicon-douglas.pdf" download><span>Baixar CV</span><svg class="i" aria-hidden="true"><use href="/icons.svg#down"/></svg></a>
       </div>
     </div>
   </div>
+  <div class="wrap foot">
+    <span>© 2026 Maicon Douglas</span>
+    <a class="link" href="#topo"><span>Voltar ao topo</span><svg class="i" aria-hidden="true"><use href="/icons.svg#up"/></svg></a>
+  </div>
 </footer>
 
-<script type="module" src="/src/main.js"></script>
-<script type="module" src="/assets/system.js"></script>
-<script type="module" src="/assets/motion/motion.js"></script>
-<script type="module" src="/assets/layout/layout.js"></script>
+<dialog class="sheet" id="d-marketing" aria-labelledby="d-marketing-h">
+  <div class="sheet__top"><h2 id="d-marketing-h">Agente de Marketing com IA</h2><button class="icon-btn" type="button" data-close aria-label="Fechar"><svg class="i" aria-hidden="true"><use href="/icons.svg#close"/></svg></button></div>
+  <div class="sheet__body">
+    <section><h3>Contexto</h3><p>O agente busca ofertas na Shopee e no Mercado Livre, filtra as que valem a pena e publica por nicho no Telegram e no WhatsApp. Roda sozinho, e uma pessoa pode aprovar cada post antes.</p></section>
+    <section><h3>Decisões técnicas</h3><ul>
+      <li><strong>A IA não decide nada.</strong> Preço, desconto, cupom e link são calculados em código. Se o modelo inventar um número, ele não chega ao post.</li>
+      <li><strong>Promoção precisa de prova.</strong> O preço é comparado com a mediana do histórico, sem os últimos 3 dias, para não cair em aumento antes da “oferta”.</li>
+      <li><strong>Cada serviço vê só o que precisa.</strong> O leitor de cupons não acessa o banco, e o agente não guarda a sessão do Telegram.</li>
+    </ul></section>
+    <figure><figcaption>Só um processo consegue reservar o post: a troca de estado é atômica. <code>core/scheduler.py</code></figcaption>
+<pre tabindex="0"><code>async def _claim(self, post_id: int, now: datetime) -&gt; bool:
+    """pending → sending de forma atômica. True só para quem reivindicou."""
+    async with AsyncSession(engine) as session:
+        result = await session.execute(
+            update(ScheduledPost)
+            .where(ScheduledPost.id == post_id, ScheduledPost.status == "pending")
+            .values(status="sending", sending_at=now)
+        )
+        await session.commit()
+    return result.rowcount == 1</code></pre></figure>
+    <section><h3>O que eu faria diferente</h3><p>Hoje o banco é SQLite, e no plano gratuito do Render o disco é apagado a cada deploy. Eu começaria com um PostgreSQL gerenciado.</p></section>
+  </div>
+</dialog>
+
+<dialog class="sheet" id="d-financeiro" aria-labelledby="d-financeiro-h">
+  <div class="sheet__top"><h2 id="d-financeiro-h">Controle Financeiro</h2><button class="icon-btn" type="button" data-close aria-label="Fechar"><svg class="i" aria-hidden="true"><use href="/icons.svg#close"/></svg></button></div>
+  <div class="sheet__body">
+    <section><h3>Contexto</h3><p>Sistema multiempresa para lançar entradas e saídas, importar extratos em PDF e conversar com um assistente, pelo site ou pelo WhatsApp. O Next.js fica na frente e fala com uma API em Spring Boot.</p></section>
+    <section><h3>Decisões técnicas</h3><ul>
+      <li><strong>O navegador nunca vê o token.</strong> O Next.js guarda a sessão em cookie httpOnly e conversa com a API pelo servidor.</li>
+      <li><strong>Empresa e usuário vêm só do JWT.</strong> Nenhum endpoint de negócio aceita esses campos no pedido, e um teste com ArchUnit falha se alguém tentar.</li>
+      <li><strong>Medir antes de trocar.</strong> Só migrei o motor de IA para Spring AI depois de comparar os dois: 95% de acerto contra 87,5%.</li>
+    </ul></section>
+    <figure><figcaption>Busca vetorial com nota mínima, para não devolver um trecho irrelevante só por ser o mais próximo. <code>RagChunkRepository.java</code></figcaption>
+<pre tabindex="0"><code>public List&lt;TrechoPontuado&gt; buscarPorVetor(
+    float[] embedding, int limite, double similaridadeMinima) {
+  String sql =
+      "SELECT "
+          + COLUNAS
+          + ", 1 - (embedding &lt;=&gt; CAST(? AS vector)) AS similaridade FROM rag_chunk"
+          + " WHERE 1 - (embedding &lt;=&gt; CAST(? AS vector)) &gt;= ?"
+          + " ORDER BY embedding &lt;=&gt; CAST(? AS vector) LIMIT ?";
+  // ...
+}</code></pre></figure>
+    <section><h3>O que eu faria diferente</h3><p>O limite de requisições fica na memória de cada instância, então não vale para o conjunto. Eu usaria um contador compartilhado desde o início, e um ambiente de testes separado da produção.</p></section>
+  </div>
+</dialog>
+
+<dialog class="sheet" id="d-obraflow" aria-labelledby="d-obraflow-h">
+  <div class="sheet__top"><h2 id="d-obraflow-h">ObraFlow</h2><button class="icon-btn" type="button" data-close aria-label="Fechar"><svg class="i" aria-hidden="true"><use href="/icons.svg#close"/></svg></button></div>
+  <div class="sheet__body">
+    <section><h3>Contexto</h3><p>Pedidos de compra para construção civil. Cada obra define faixas de valor e quem aprova cada uma. O pedido segue essa fila até ser aprovado ou rejeitado.</p></section>
+    <img src="/projetos/obraflow-alcadas-1366.webp" srcset="/projetos/obraflow-alcadas-720.webp 720w, /projetos/obraflow-alcadas-1366.webp 1366w" sizes="(min-width: 820px) 740px, 90vw" width="1366" height="820" loading="lazy" alt="Simulador de alçada do ObraFlow: um pedido de R$ 12.500 exige a aprovação de duas pessoas">
+    <section><h3>Decisões técnicas</h3><ul>
+      <li><strong>O domínio não conhece HTTP nem banco.</strong> A regra de alçada é Java puro e se testa sozinha.</li>
+      <li><strong>A fila de aprovação é gravada na criação.</strong> O pedido guarda as próprias etapas, e a tela só mostra o que o back-end calculou.</li>
+      <li><strong>Validação dos dois lados.</strong> Zod responde rápido na tela, e o back-end garante a regra mesmo se a tela for ignorada.</li>
+    </ul></section>
+    <figure><figcaption>A regra no centro do sistema: no máximo uma faixa vale para cada pedido. <code>ServicoAlcada.java</code></figcaption>
+<pre tabindex="0"><code>public NivelAlcada nivelAplicavel(List&lt;NivelAlcada&gt; niveis, BigDecimal total, String codigoObra) {
+    List&lt;NivelAlcada&gt; aplicaveis = niveis.stream()
+            .filter(nivel -&gt; nivel.contem(total))
+            .toList();
+
+    if (aplicaveis.isEmpty()) {
+        throw new RegraDeNegocioException("Nao existe regra de alcada ...");
+    }
+    if (aplicaveis.size() &gt; 1) {
+        throw new ConflitoException("Ha mais de uma faixa de alcada ...");
+    }
+    return aplicaveis.get(0);
+}</code></pre></figure>
+    <section><h3>O que eu faria diferente</h3><p>Trocaria o login próprio por um provedor OAuth, tiraria as migrações da inicialização da aplicação e avisaria os aprovadores a cada etapa.</p></section>
+  </div>
+</dialog>
+
+<dialog class="sheet" id="d-whatsapp" aria-labelledby="d-whatsapp-h">
+  <div class="sheet__top"><h2 id="d-whatsapp-h">Agente de IA no WhatsApp</h2><button class="icon-btn" type="button" data-close aria-label="Fechar"><svg class="i" aria-hidden="true"><use href="/icons.svg#close"/></svg></button></div>
+  <div class="sheet__body">
+    <section><h3>Contexto</h3><p>Um assistente de prospecção que conversa com empresas, qualifica o interesse e faz até quatro contatos em horário comercial. Quando o cliente pede preço ou reunião, ele se cala e chama uma pessoa.</p></section>
+    <section><h3>Decisões técnicas</h3><ul>
+      <li><strong>A IA só escreve rascunho.</strong> O texto volta em formato validado, e o código decide se pode sair.</li>
+      <li><strong>Fila no Postgres, sem Redis.</strong> Com <span translate="no">SKIP LOCKED</span>, duas instâncias nunca pegam a mesma mensagem, e há um serviço a menos para manter.</li>
+      <li><strong>Quem pede para parar não recebe mais nada.</strong> O pedido fica em um registro que só aceita inclusão, pensando na LGPD.</li>
+    </ul></section>
+    <figure><figcaption>O filtro percorre as regras em ordem e para na primeira que bloquear. <code>src/domain/gate</code></figcaption>
+<pre tabindex="0"><code>export const primeiroBloqueio = (input: GateInput): Bloqueio | null =&gt; {
+  for (const slot of GUARD_SLOTS) {
+    if (!slot.guard) continue;
+    const reason = slot.guard(input);
+    if (reason !== null) {
+      return { reason, detail: detalhePadrao(reason) };
+    }
+  }
+  return null;
+};</code></pre></figure>
+    <section><h3>O que eu faria diferente</h3><p>A conexão pelo Baileys não é oficial e cai em algumas redes. Como o canal está isolado em uma interface, o próximo passo é trocar pela API oficial da Meta.</p></section>
+  </div>
+</dialog>
+
+<dialog class="sheet" id="d-hefoglass" aria-labelledby="d-hefoglass-h">
+  <div class="sheet__top"><h2 id="d-hefoglass-h">HefoGlass</h2><button class="icon-btn" type="button" data-close aria-label="Fechar"><svg class="i" aria-hidden="true"><use href="/icons.svg#close"/></svg></button></div>
+  <div class="sheet__body">
+    <section><h3>Contexto</h3><p>Sistema de gestão para vidraçarias: orçamento, produção, agenda, entrega e cobrança no mesmo lugar. O vidraceiro descreve o serviço em uma frase e recebe o rascunho do orçamento.</p></section>
+    <section><h3>Decisões técnicas</h3><ul>
+      <li><strong>Nenhum preço é inventado.</strong> Se a IA falha ou demora, o item fica sem preço e a pessoa preenche.</li>
+      <li><strong>Sugestão fica marcada até ser revisada.</strong> O orçamento avisa enquanto houver preço vindo da IA.</li>
+      <li><strong>A compra sai do orçamento.</strong> A lista de materiais já inclui 10% de perda.</li>
+    </ul></section>
+    <section><h3>O que eu faria diferente</h3><p>O aplicativo do instalador ainda precisa de internet, e obra nem sempre tem sinal. Eu teria desenhado para funcionar sem conexão desde o começo.</p></section>
+  </div>
+</dialog>
+
 </body>
 </html>

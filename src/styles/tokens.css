@@ -1,9 +1,46 @@
-/* Cores da marca. A Fase 1 completa com tipografia, espaço, raios e sombras. */
 :root {
-  --color-bg: #0a0d14;
-  --color-surface: #131824;
-  --color-ink: #e9edf3;
-  --color-muted: #8891a1;
-  --color-accent: #5ab9fc;
-  --color-accent-ink: #0a0d14;
+  /* cor */
+  --bg: #0a0d14;
+  --surface: #10151f;
+  --surface-2: #171d2a;
+  --line: rgb(233 237 243 / 0.1);
+  --line-strong: rgb(233 237 243 / 0.38);
+  --ink: #e9edf3;
+  --ink-2: #b7bfcd;
+  --muted: #8f98a8;
+  --accent: #5ab9fc;
+  --accent-ink: #0a0d14;
+
+  /* tipo: razão 1.25, fluida de 360 a 1440 px */
+  --font: "Reddit Sans Variable", system-ui, sans-serif;
+  --mono: "JetBrains Mono Variable", ui-monospace, Consolas, monospace;
+  --fs-xs: 0.8125rem;
+  --fs-sm: 0.9375rem;
+  --fs-md: clamp(1rem, 0.979rem + 0.093vw, 1.0625rem);
+  --fs-lg: clamp(1.125rem, 1.063rem + 0.278vw, 1.3125rem);
+  --fs-xl: clamp(1.375rem, 1.25rem + 0.556vw, 1.75rem);
+  --fs-2xl: clamp(1.875rem, 1.542rem + 1.481vw, 2.875rem);
+  --fs-hero: clamp(2.5rem, 1.75rem + 3.333vw, 4.75rem);
+  --fs-close: clamp(3rem, 1.667rem + 5.926vw, 7rem);
+
+  /* espaço: múltiplos de 4 e 8 */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-section: clamp(88px, 11vw, 160px);
+  --gutter: clamp(20px, 4.5vw, 64px);
+  --page: 1240px;
+  --nav-h: 72px;
+
+  /* forma */
+  --r-sm: 8px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-pill: 999px;
+  --shadow: 0 32px 64px -40px rgb(0 0 0 / 0.9);
 }

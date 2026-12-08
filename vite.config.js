@@ -15,9 +15,6 @@ export default defineConfig({
     },
   ],
   build: {
-    // bundle novo fica em /build para não misturar com o kit antigo em /assets,
-    // que sai do projeto na Fase 1
-    assetsDir: 'build',
     target: 'es2022',
   },
 });

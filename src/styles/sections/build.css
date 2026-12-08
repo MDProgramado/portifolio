@@ -1,0 +1,13 @@
+.build__grid { display: grid; gap: var(--s-7); }
+.build__visual { max-width: 340px; margin-inline: auto; width: 100%; }
+.chapter { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); padding-block: clamp(28px, 3.6vw, 44px); border-top: 1px solid var(--line); }
+.chapter:last-child { border-bottom: 1px solid var(--line); }
+.chapter__n { font: 500 var(--fs-sm)/1 var(--mono); color: var(--accent); padding-top: 0.6em; }
+.chapter p { margin-top: var(--s-3); color: var(--ink-2); max-width: 34rem; }
+.chapter .link { margin-top: var(--s-2); text-align: left; }
+
+@media (min-width: 1000px) {
+  .build__grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(48px, 7vw, 112px); }
+  .build__visual { order: 2; max-width: none; }
+  .layers { position: sticky; top: calc(var(--nav-h) + 48px); width: 100%; max-height: calc(100svh - var(--nav-h) - 96px); }
+}

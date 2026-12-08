@@ -1,0 +1,51 @@
+/* mais projetos */
+.filters { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-bottom: var(--s-5); }
+.filters button { min-height: 44px; padding: 8px 20px; border-radius: var(--r-pill); border: 1px solid var(--line-strong); font-size: var(--fs-sm); font-weight: 500; color: var(--ink-2); transition: color 160ms, border-color 160ms, background-color 160ms; }
+.filters button:hover { color: var(--ink); border-color: var(--ink); }
+.filters button:active { background: rgb(233 237 243 / 0.12); }
+.filters button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.more { display: grid; gap: var(--s-4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.card { display: flex; flex-direction: column; padding: clamp(20px, 2.2vw, 28px); border: 1px solid var(--line); border-radius: var(--r-md); background: var(--surface); transition: border-color 160ms; }
+.card[hidden] { display: none; }
+.card:hover { border-color: rgb(233 237 243 / 0.24); }
+.card h3 { font-size: var(--fs-lg); }
+.card p { margin-top: var(--s-2); color: var(--ink-2); font-size: var(--fs-sm); }
+.card .chips { margin-top: var(--s-4); }
+.card__links { display: flex; gap: var(--s-5); margin-top: auto; padding-top: var(--s-3); }
+
+/* experiência e formação */
+.time { display: grid; gap: var(--s-7) clamp(40px, 6vw, 96px); }
+.time h3 { font-size: var(--fs-lg); color: var(--ink-2); margin-bottom: var(--s-5); }
+.line { position: relative; display: grid; gap: var(--s-6); padding-left: 32px; }
+.line::before { content: ""; position: absolute; left: 6px; top: 10px; bottom: 0; width: 1px; background: var(--line-strong); }
+.line > li { position: relative; }
+.line > li::before { content: ""; position: absolute; left: -32px; top: 7px; width: 13px; height: 13px; border-radius: 50%; background: var(--bg); border: 2px solid var(--muted); }
+.line > li.now::before { background: var(--accent); border-color: var(--accent); }
+.line h4 { font-size: var(--fs-xl); letter-spacing: -0.02em; }
+.line .role { margin-top: 6px; color: var(--ink); }
+.line .when { margin-top: 2px; font-size: var(--fs-sm); color: var(--muted); }
+.line ul { margin-top: var(--s-3); display: grid; gap: var(--s-2); color: var(--ink-2); max-width: 36rem; }
+@media (min-width: 900px) { .time { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); } }
+
+/* sobre */
+.about { display: grid; gap: var(--s-7); align-items: center; }
+.about__photo { max-width: 400px; width: 100%; border-radius: var(--r-lg); overflow: clip; }
+.about__photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.about__text p { margin-top: var(--s-4); max-width: 36rem; color: var(--ink-2); font-size: var(--fs-lg); line-height: 1.55; }
+.about__text h2 + p { margin-top: var(--s-5); }
+.facts { margin-top: var(--s-6); max-width: 36rem; }
+.facts div { display: grid; grid-template-columns: 5rem minmax(0, 1fr); gap: var(--s-4); padding-block: 14px; border-top: 1px solid var(--line); }
+.facts div:last-child { border-bottom: 1px solid var(--line); }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; }
+@media (min-width: 900px) { .about { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(48px, 7vw, 112px); } .about__photo { max-width: none; } }
+
+/* contato */
+.contact { border-top: 1px solid var(--line); }
+.contact h2 { font-size: var(--fs-close); letter-spacing: -0.045em; line-height: 1; }
+.contact__lead { margin-top: var(--s-5); max-width: 34rem; font-size: var(--fs-lg); line-height: 1.5; color: var(--ink-2); }
+.contact__row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3) var(--s-5); margin-top: var(--s-7); }
+.copy { min-height: 64px; padding-inline: 30px; font-size: var(--fs-lg); overflow-wrap: anywhere; }
+.contact__links { display: flex; flex-wrap: wrap; gap: 0 var(--s-5); }
+.foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-4); padding-block: var(--s-5); border-top: 1px solid var(--line); color: var(--muted); font-size: var(--fs-sm); }
+@media (max-width: 479px) { .copy { width: 100%; padding-inline: 16px; font-size: var(--fs-md); } }
