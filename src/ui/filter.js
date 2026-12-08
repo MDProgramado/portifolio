@@ -22,6 +22,7 @@ export function initFilter() {
       if (motionOn()) {
         running?.progress(1);
         gsap.killTweensOf(cards);
+        for (const card of cards) card.classList.remove('pre');
         gsap.set(cards, { clearProps: 'opacity,transform' });
         const state = Flip.getState(cards);
         apply(filter);

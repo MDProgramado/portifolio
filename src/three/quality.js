@@ -7,6 +7,7 @@ export function detect(renderer) {
   const mobile = matchMedia('(max-width: 999px), (pointer: coarse)').matches;
   const weak = WEAK.test(gpu);
   return {
+    cheap: mobile || weak,
     dpr: Math.min(devicePixelRatio, mobile ? 1.5 : 2),
     packets: mobile ? 120 : 400,
     bloom: !mobile && !weak && (navigator.hardwareConcurrency || 2) >= 4,

@@ -20,7 +20,8 @@ export function createLabels(ports) {
   document.body.append(box);
 
   function place(el, opacity, camera, w, h, x) {
-    el.style.opacity = opacity.toFixed(2);
+    const o = opacity.toFixed(2);
+    if (el.shown !== o) el.style.opacity = el.shown = o;
     if (opacity < 0.01) return;
     v.project(camera);
     if (x !== undefined) v.x = x; // rótulos alinhados em coluna

@@ -3,6 +3,8 @@
 /* hero: escondido até a entrada; aparece sozinho se o JS demorar 1,2 s */
 .anim:not(.intro-done) :is(.hero__text > *, .core) { visibility: hidden; animation: hero-show 0s 1.2s forwards; }
 @keyframes hero-show { to { visibility: visible; } }
+/* ainda não entrou na tela */
+.anim .pre { opacity: 0; }
 .hint { display: none; }
 .anim .core .hx-packet { display: none; }
 .packet { fill: none; stroke: var(--accent); stroke-width: 2.5; }

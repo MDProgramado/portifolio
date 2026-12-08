@@ -62,9 +62,9 @@ export function chaptersPinned({ signal }) {
 
 // Celular e janela baixa: fluxo normal, cada bloco sobe ao entrar. Onde a
 // ilustração fica ao lado do texto, ela acende a camada lida.
-export function chaptersStacked() {
+export function chaptersStacked({ signal }) {
   chapters.forEach((chapter, i) => {
-    rise(chapter.children, chapter);
+    rise(chapter.children, chapter, signal);
     ScrollTrigger.create({ trigger: chapter, start: 'top 55%', end: 'bottom 55%', onToggle: (s) => s.isActive && light(i) });
   });
   return reset;

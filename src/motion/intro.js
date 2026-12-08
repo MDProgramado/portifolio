@@ -1,5 +1,5 @@
 import { gsap } from 'gsap';
-import { glOn } from '../three/state.js';
+import { core, glOn } from '../three/state.js';
 import { DUR, EASE, STAGGER } from './tokens.js';
 import { revealLines } from './text.js';
 
@@ -26,7 +26,7 @@ export async function playIntro() {
     .from('.hero__who', rise, 0.15)
     .from('.hero__lead', rise, 0.2)
     .from(['.pill', '.hero__cta'], { ...rise, stagger: STAGGER.base }, 0.35);
-  if (glOn()) return; // o núcleo em 3D tem a própria entrada
+  if (glOn() && core.desktop) return; // o núcleo em 3D tem a própria entrada
   // o desenho monta de fora para dentro
   tl
     .from('.core > .hx', {

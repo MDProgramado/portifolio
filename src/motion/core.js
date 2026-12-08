@@ -7,6 +7,13 @@ let unmount = null;
 let loading = null;
 const idle = window.requestIdleCallback ?? ((fn) => setTimeout(fn, 200));
 
+// No celular o núcleo fica abaixo da dobra: só baixa quando a pessoa rola ou
+// toca. Até lá, o desenho em SVG ocupa o lugar dele.
+const wanted = () => new Promise((go) => {
+  if (core.desktop || window.scrollY > 0) { go(); return; }
+  for (const type of ['scroll', 'pointerdown', 'keydown']) window.addEventListener(type, go, { once: true, passive: true });
+});
+
 function giveUp() {
   failGl();
   ScrollTrigger.refresh();
@@ -19,12 +26,13 @@ export function syncCore() {
     return;
   }
   if (unmount || loading) return;
-  loading = new Promise((r) => idle(r, { timeout: 1500 }))
+  loading = wanted()
+    .then(() => new Promise((r) => idle(r, { timeout: 1500 })))
     .then(() => import('../three/index.js'))
-    .then((m) => m.mount())
-    .then((fn) => { unmount = fn; })
+    .then((m) => glOn() && m.mount())
+    .then((fn) => { unmount = fn || null; })
     .catch(giveUp)
-    .finally(() => { loading = null; if (!glOn()) syncCore(); });
+    .finally(() => { loading = null; if (!glOn()) syncCore(); else if (!unmount) syncCore(); });
 }
 
 // --- o caminho do núcleo pela página ---

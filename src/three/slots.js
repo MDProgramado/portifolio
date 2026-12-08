@@ -10,7 +10,9 @@ const els = {
   build: document.querySelector('.layers'),
   contact: document.querySelector('.contact__slot'),
 };
-const $ = (name) => els[name].getBoundingClientRect();
+// cada caixa é medida no máximo uma vez por quadro
+let rects = {};
+const $ = (name) => (rects[name] ??= els[name].getBoundingClientRect());
 
 const boxes = {
   hero() { const r = $('hero'); return { x: r.left + r.width / 2, y: r.top + r.height * 0.52, u: r.width / WIDE, r }; },
@@ -42,11 +44,14 @@ let current = 'hero';
 let alpha = 0;
 function appear(dt) {
   const seen = (name) => { const r = $(name); return Math.max(0, Math.min(r.bottom, innerHeight) - Math.max(r.top, 0)) / Math.max(1, r.height); };
-  const best = ['hero', 'build', 'contact'].reduce((a, b) => (seen(b) > seen(a) ? b : a));
+  const best = ['hero', 'build', 'contact'].reduce((a, b) => (seen(b) > seen(a) ? b : a), current);
   const want = best === current && seen(best) > 0.08 ? 1 : 0;
   alpha += (want - alpha) * (1 - Math.exp(-dt * 10));
   if (best !== current && alpha < 0.03) current = best;
   return { ...boxes[current](), alpha, explode: current === 'build' ? 1 : 0, corner: 0, contact: 0 };
 }
 
-export const currentView = (dt) => (core.desktop ? travel() : appear(dt));
+export function currentView(dt) {
+  rects = {};
+  return core.desktop ? travel() : appear(dt);
+}

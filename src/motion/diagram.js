@@ -1,12 +1,13 @@
 import { gsap } from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { DUR, EASE, STAGGER } from './tokens.js';
+import { onSeen, whileSeen } from './seen.js';
 
 // Um pacote é um traço curto que corre sobre uma cópia da linha.
-function packets(svg, selector, delay = 0) {
+function packets(svg, selector, signal, delay = 0) {
   const copies = [...svg.querySelectorAll(selector)].map((path) => {
     const copy = path.cloneNode();
     copy.removeAttribute('marker-end');
+    copy.removeAttribute('style');
     copy.setAttribute('class', 'packet');
     path.after(copy);
     return copy;
@@ -17,32 +18,27 @@ function packets(svg, selector, delay = 0) {
       .to(p, { drawSVG: '100% 100%', duration: 0.6, ease: 'power1.out' }, '>')
       .set(p, { opacity: 0 });
   });
-  return { tl, remove: () => copies.forEach((c) => c.remove()) };
+  signal.addEventListener('abort', () => {
+    tl.kill();
+    copies.forEach((c) => c.remove());
+  });
+  whileSeen(svg, signal, (seen) => tl.paused(!seen));
 }
 
-export function corePackets() {
-  const svg = document.querySelector('.core');
+export function corePackets(signal) {
   // espera o núcleo terminar de montar
-  const { tl, remove } = packets(svg, '.hx-link', 2);
-  ScrollTrigger.create({ trigger: svg, start: 'top bottom', end: 'bottom top', onToggle: (s) => tl.paused(!s.isActive) });
-  return remove;
+  packets(document.querySelector('.core'), '.hx-link', signal, 2);
 }
 
-export function diagram(svg) {
-  const edges = svg.querySelectorAll('.dg-edge');
-  const { tl: loop, remove } = packets(svg, '.dg-edge');
-  let drawn = false;
-  let inView = false;
-  const sync = () => loop.paused(!(drawn && inView));
-
-  gsap.set(edges, { markerEnd: 'none' });
-  gsap.timeline({
-    scrollTrigger: { trigger: svg, start: 'top 75%', once: true },
-    onComplete() { gsap.set(edges, { clearProps: 'markerEnd,strokeDasharray,strokeDashoffset' }); drawn = true; sync(); },
-  })
-    .from(svg.querySelectorAll('.dg-node'), { autoAlpha: 0, y: 10, duration: DUR.base, ease: EASE.out, stagger: STAGGER.tight })
-    .from(edges, { drawSVG: 0, duration: 0.6, ease: EASE.both, stagger: STAGGER.base }, 0.35);
-  ScrollTrigger.create({ trigger: svg, start: 'top bottom', end: 'bottom top', onToggle: (s) => { inView = s.isActive; sync(); } });
-
-  return remove;
+export function diagram(svg, signal) {
+  onSeen(svg, { line: 75, signal }, () => {
+    const edges = svg.querySelectorAll('.dg-edge');
+    const clear = () => gsap.set(edges, { clearProps: 'all' });
+    svg.classList.remove('pre');
+    gsap.set(edges, { markerEnd: 'none' }); // a seta só aparece com a linha pronta
+    const tl = gsap.timeline({ onComplete() { clear(); packets(svg, '.dg-edge', signal); } })
+      .from(svg.querySelectorAll('.dg-node'), { autoAlpha: 0, y: 10, duration: DUR.base, ease: EASE.out, stagger: STAGGER.tight })
+      .from(edges, { drawSVG: 0, duration: 0.6, ease: EASE.both, stagger: STAGGER.base }, 0.35);
+    signal.addEventListener('abort', () => { tl.progress(1, true).kill(); clear(); });
+  });
 }

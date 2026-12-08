@@ -1,5 +1,4 @@
 /* Núcleo 3D. "gl" = a página conta com ele; "gl-ready" = já está na tela. */
-.gl .core { visibility: hidden !important; animation: none !important; }
 .gl .core-slot { touch-action: pan-y; }
 
 .gl-canvas { position: fixed; inset: 0 auto auto 0; width: 100vw; height: 100vh; height: 100lvh; z-index: -1; pointer-events: none; }
@@ -15,7 +14,8 @@
 
 /* o núcleo passa por trás da faixa, nunca por trás do texto dela */
 .gl .stack { background: var(--bg); }
-.gl .layers { visibility: hidden; }
+.gl-ready :is(.core, .layers) { visibility: hidden !important; animation: none !important; }
+@media (min-width: 1000px) { .gl :is(.core, .layers) { visibility: hidden !important; animation: none !important; } }
 
 .contact > .section { position: relative; }
 .contact__slot { display: none; }

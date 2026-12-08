@@ -1,11 +1,11 @@
 import {
-  Color, DirectionalLight, Group, MathUtils, PMREMGenerator, PerspectiveCamera, Scene, Vector3, WebGLRenderer,
+  Color, DirectionalLight, Group, HemisphereLight, MathUtils, PMREMGenerator, PerspectiveCamera, Scene, Vector3, WebGLRenderer,
 } from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { gsap } from 'gsap';
 import { core, failGl } from './state.js';
 import { detect, watch } from './quality.js';
-import { createLayers } from './layers.js';
+import { createLayers, look } from './layers.js';
 import { createPorts } from './ports.js';
 import { createPackets } from './packets.js';
 import { createLabels } from './labels.js';
@@ -15,6 +15,9 @@ const root = document.documentElement;
 const VIEW_H = 10; // altura visível no plano z = 0, em unidades da cena
 const FOV = 24;
 const TILT = 0.5;
+
+// devolve a vez ao navegador entre uma parte pesada e outra
+const breathe = () => new Promise((r) => setTimeout(r, 30));
 
 export async function mount() {
   const canvas = document.createElement('canvas');
@@ -26,19 +29,26 @@ export async function mount() {
 
   const quality = detect(renderer);
   renderer.setPixelRatio(quality.dpr);
+  await breathe();
 
   const scene = new Scene();
   const background = new Color(0x0a0d14);
   const camera = new PerspectiveCamera(FOV, 1, 1, 100);
   camera.position.z = VIEW_H / 2 / Math.tan(MathUtils.degToRad(FOV / 2));
 
-  const pmrem = new PMREMGenerator(renderer);
-  const room = new RoomEnvironment();
-  const env = pmrem.fromScene(room, 0.04);
-  scene.environment = env.texture;
-  scene.environmentIntensity = 0.4;
-  room.dispose();
-  pmrem.dispose();
+  let env = null;
+  look.cheap = quality.cheap;
+  if (look.cheap) scene.add(new HemisphereLight(0xa9c8ef, 0x1a2a44, 1.1));
+  else {
+    const pmrem = new PMREMGenerator(renderer);
+    const room = new RoomEnvironment();
+    env = pmrem.fromScene(room, 0.04);
+    scene.environment = env.texture;
+    scene.environmentIntensity = 0.4;
+    room.dispose();
+    pmrem.dispose();
+  }
+  await breathe();
   const key = new DirectionalLight(0xbfe1ff, 1.5);
   key.position.set(-4, 6, 8);
   scene.add(key);
@@ -135,7 +145,7 @@ export async function mount() {
 
   // monta de fora para dentro
   const outsideIn = [...layers.items].reverse();
-  gsap.set([...outsideIn, ...ports.items], { intro: 0 });
+  if (core.desktop) gsap.set([...outsideIn, ...ports.items], { intro: 0 });
   await renderer.compileAsync(scene, camera);
   root.classList.add('gl-ready');
   gsap.ticker.add(frame);
@@ -156,7 +166,7 @@ export async function mount() {
     observer.disconnect();
     labels.dispose();
     scene.traverse((o) => { o.geometry?.dispose(); o.material?.dispose?.(); o.dispose?.(); });
-    env.dispose();
+    env?.dispose();
     composer?.dispose();
     renderer.dispose();
     renderer.forceContextLoss();

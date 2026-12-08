@@ -16,9 +16,11 @@ import { initCopyEmail } from './ui/copy-email.js';
 import { initFilter } from './ui/filter.js';
 import { initVideos } from './ui/video.js';
 
-initMotion();
 initMenu();
 initCaseDialogs();
 initCopyEmail();
 initFilter();
 initVideos();
+
+// numa tarefa à parte, para a primeira pintura não esperar
+requestAnimationFrame(() => setTimeout(initMotion));

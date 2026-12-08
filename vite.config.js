@@ -12,6 +12,19 @@ export default defineConfig({
         order: 'pre',
         handler: (html) => html.replaceAll('__SITE_URL__', siteUrl),
       },
+      generateBundle() {
+        const emit = (fileName, source) => this.emitFile({ type: 'asset', fileName, source });
+        emit('robots.txt', `User-agent: *
+Allow: /
+
+Sitemap: ${siteUrl}/sitemap.xml
+`);
+        emit('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>${siteUrl}/</loc></url>
+</urlset>
+`);
+      },
     },
   ],
   build: {

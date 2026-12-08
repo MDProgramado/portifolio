@@ -1,4 +1,4 @@
-import { Color, CylinderGeometry, EdgesGeometry, Group, LineBasicMaterial, LineSegments, MathUtils, Mesh, MeshStandardMaterial } from 'three';
+import { Color, CylinderGeometry, EdgesGeometry, Group, LineBasicMaterial, LineSegments, MathUtils, Mesh, MeshLambertMaterial, MeshStandardMaterial } from 'three';
 
 const { lerp } = MathUtils;
 const DARK = new Color(0x1c3150);
@@ -17,19 +17,20 @@ const SHAPE = [
 const FLOOR = -0.7;
 const PLATE = { r: 1.36, h: 0.3, gap: 1.2 };
 
+// celular e GPU fraca: sem reflexos, shader bem mais barato
+export const look = { cheap: false };
+
 export function hexPrism(r, h) {
   const geometry = new CylinderGeometry(r, r, h, 6);
-  const material = new MeshStandardMaterial({
-    color: DARK, metalness: 0.85, roughness: 0.48, flatShading: true,
-    polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1,
-  });
+  const base = { color: DARK, flatShading: true, polygonOffset: true, polygonOffsetFactor: 1, polygonOffsetUnits: 1 };
+  const material = look.cheap ? new MeshLambertMaterial(base) : new MeshStandardMaterial({ ...base, metalness: 0.85, roughness: 0.48 });
   const edge = new LineBasicMaterial({ color: EDGE });
   const group = new Group();
   group.add(new Mesh(geometry, material), new LineSegments(new EdgesGeometry(geometry), edge));
   return { group, glow: 0, paint(g) { // 0 = escuro, 1 = aceso
     material.color.lerpColors(DARK, LIT, g);
-    material.emissive.copy(ACCENT).multiplyScalar(g * 0.22);
-    material.metalness = lerp(0.85, 0, g);
+    material.emissive.copy(ACCENT).multiplyScalar(g * (look.cheap ? 0.4 : 0.22));
+    if (!look.cheap) material.metalness = lerp(0.85, 0, g);
     edge.color.lerpColors(EDGE, ACCENT, 0.25 + 0.75 * g);
   } };
 }
