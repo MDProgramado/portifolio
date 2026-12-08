@@ -19,3 +19,6 @@ Thumbs.db
 
 # gravações brutas (51 MB); o site usa os recortes de public/videos
 design/originais/
+
+# capturas e relatórios locais
+design/entrega/
