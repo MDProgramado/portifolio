@@ -28,6 +28,9 @@ As letras de "Vamos conversar?" usam 25 ms, para o conjunto não passar de 400 m
 | `chapters.js` | "Como eu construo": pin no desktop, blocos no celular |
 | `diagram.js` | Linhas que se desenham e pacotes que correm (DrawSVG) |
 | `scroll.js` | Entradas, molduras dos cases, linha do tempo |
+| `seen.js` | Avisa quando um elemento entra na tela (IntersectionObserver, mais leve que um ScrollTrigger por entrada) |
+| `core.js` | Carrega o núcleo 3D e o leva pela página |
+| `position.js` | Devolve a pessoa ao ponto em que estava ao recarregar |
 | `pointer.js` | Inclinação das molduras e botão magnético |
 
 O Flip fica junto da lógica que ele anima: `ui/filter.js` e `ui/case-dialog.js`.

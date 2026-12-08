@@ -9,6 +9,7 @@ import { applyPreference, initMotionToggle } from './preference.js';
 import { playIntro, skipIntro } from './intro.js';
 import { navActive, navVisibility } from './nav.js';
 import { initAnchors } from './anchors.js';
+import { keepPosition } from './position.js';
 import { marquee } from './marquee.js';
 import { chaptersPinned, chaptersStacked } from './chapters.js';
 import { corePackets, diagram } from './diagram.js';
@@ -72,12 +73,7 @@ function build({ desktop, fine }, signal) {
 }
 
 export function initMotion() {
-  // Recarregou no meio da página ou chegou por um link com #seção: o pin vai
-  // empurrar tudo para baixo, então guarda o que está na tela para voltar.
-  const top = (el) => el.getBoundingClientRect().top;
-  const reading = window.scrollY > 0 && $$('main > section, footer').find((el) => el.getBoundingClientRect().bottom > 120);
-  const readingTop = reading && top(reading);
-
+  const restore = keepPosition();
   initAnchors();
   gsap.matchMedia().add(
     {
@@ -102,8 +98,8 @@ export function initMotion() {
     },
   );
   initMotionToggle(() => gsap.matchMediaRefresh());
-  if (reading) {
+  if (restore) {
     ScrollTrigger.refresh();
-    window.scrollBy({ top: top(reading) - readingTop, behavior: 'instant' });
+    restore();
   }
 }
