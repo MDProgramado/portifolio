@@ -12,22 +12,25 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Maicon Douglas: sistemas full-stack em Java e TypeScript">
 <meta property="og:description" content="Seis sistemas publicados em Spring Boot, Angular e Next.js, com código aberto e deploy próprio.">
-<meta property="og:image" content="share.jpg">
+<meta property="og:url" content="__SITE_URL__/">
+<meta property="og:image" content="__SITE_URL__/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#0a0d14">
-<!-- <link rel="canonical" href="https://[domain]/"> -->
+<link rel="canonical" href="__SITE_URL__/">
 <meta name="site-kind" content="software">
 <meta name="page-type" content="software">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Reddit+Sans:wght@400..700&family=JetBrains+Mono:wght@400..500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/system.css">
-<link rel="stylesheet" href="assets/ui/cards.css">
-<link rel="stylesheet" href="assets/motion/motion.css">
-<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
-<link rel="stylesheet" href="assets/layout/layout.css">
-<link rel="stylesheet" href="assets/icons/icon.css">
+<link rel="stylesheet" href="/assets/system.css">
+<link rel="stylesheet" href="/assets/ui/cards.css">
+<link rel="stylesheet" href="/assets/motion/motion.css">
+<link rel="stylesheet" href="/assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="/assets/layout/layout.css">
+<link rel="stylesheet" href="/assets/icons/icon.css">
 <style>
 :root {
   --p-bg: #0a0d14; --p-surface: #131824; --p-ink: #e9edf3; --p-muted: #8891a1;
@@ -42,7 +45,7 @@
   --display-tracking-xl: -0.04em;
 }
 </style>
-<link rel="stylesheet" href="assets/ui/base.css">
+<link rel="stylesheet" href="/assets/ui/base.css">
 <!-- page CSS: only what sits inside a visual and the kit lacks -->
 <style>
   /* one app window: a real screenshot inside browser chrome */
@@ -93,13 +96,13 @@
 </style>
 <!-- the hero's entrance: set before the first paint, after the stylesheets -->
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
-<script src="assets/backgrounds/backgrounds.js"></script>
+<script src="/assets/backgrounds/backgrounds.js"></script>
 <!-- moments: the guard, then the loader, its lib and the two dealt moments -->
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
-<link rel="modulepreload" href="assets/moments/moments.js">
-<link rel="modulepreload" href="assets/moments/lib.js">
-<link rel="modulepreload" href="assets/moments/pinned-chapters/moment.js">
-<link rel="modulepreload" href="assets/moments/liquid-type/moment.js">
+<link rel="modulepreload" href="/assets/moments/moments.js">
+<link rel="modulepreload" href="/assets/moments/lib.js">
+<link rel="modulepreload" href="/assets/moments/pinned-chapters/moment.js">
+<link rel="modulepreload" href="/assets/moments/liquid-type/moment.js">
 </head>
 <body>
 
@@ -125,7 +128,7 @@
               <a href="https://github.com/MDProgramado/radar_ev" target="_blank" rel="noopener">Radar +EV<span>Apostas com valor positivo</span></a>
             </div>
             <a class="menu-card span-3 start-10" href="#projetos">
-              <div class="panel"><img class="frame__img" src="assets/projetos/obraflow-tela-login.jpg" alt="Tela de login do ObraFlow" width="600" height="395" loading="lazy" data-source="client" data-subject="ObraFlow"></div>
+              <div class="panel"><img class="frame__img" src="/assets/projetos/obraflow-tela-login.jpg" alt="Tela de login do ObraFlow" width="600" height="395" loading="lazy" data-source="client" data-subject="ObraFlow"></div>
               <span class="t-card">Seis sistemas publicados</span>
               <span class="t-small muted">Deploy e código aberto</span>
             </a>
@@ -162,7 +165,7 @@
         <div class="ly-piece" aria-hidden="true">
           <div class="win">
             <div class="win__bar" style="padding-left: 0"><b>ObraFlow</b> · Pedidos<span class="sp"></span><span>obraflow.app</span></div>
-            <img src="assets/projetos/obraflow-tela-pedidos-lista-640.jpg" alt="" width="1366" height="900" fetchpriority="high" data-source="client" data-subject="ObraFlow">
+            <img src="/assets/projetos/obraflow-tela-pedidos-lista-640.jpg" alt="" width="1366" height="900" fetchpriority="high" data-source="client" data-subject="ObraFlow">
           </div>
         </div>
       </div>
@@ -185,7 +188,7 @@
       </div>
       <div class="win showcase">
         <div class="win__bar" style="padding-left: 0"><b>ObraFlow</b> · Pedido<span class="sp"></span><span>detalhe do pedido</span></div>
-        <img src="assets/projetos/obraflow-tela-pedido-detalhe.jpg" alt="Detalhe de um pedido de compra no ObraFlow, com itens, valores e a alçada de aprovação" width="1280" height="977" loading="lazy" data-source="client" data-subject="ObraFlow">
+        <img src="/assets/projetos/obraflow-tela-pedido-detalhe.jpg" alt="Detalhe de um pedido de compra no ObraFlow, com itens, valores e a alçada de aprovação" width="1280" height="977" loading="lazy" data-source="client" data-subject="ObraFlow">
       </div>
     </div>
   </section>
@@ -200,17 +203,17 @@
         <a class="card card--row span-4" href="https://obraflow-xi-liard.vercel.app" target="_blank" rel="noopener">
           <h3>ObraFlow</h3>
           <p>Pedidos de compra com aprovação por alçada na construção civil. Spring Boot 4 e Next.js.</p>
-          <div class="panel panel--flush"><img class="frame__img" src="assets/projetos/obraflow-tela-alcadas-simulador.jpg" alt="Simulador de alçadas do ObraFlow" width="600" height="395" loading="lazy" data-source="client" data-subject="ObraFlow"></div>
+          <div class="panel panel--flush"><img class="frame__img" src="/assets/projetos/obraflow-tela-alcadas-simulador.jpg" alt="Simulador de alçadas do ObraFlow" width="600" height="395" loading="lazy" data-source="client" data-subject="ObraFlow"></div>
         </a>
         <a class="card card--row span-4" href="https://controle-gastos-three-blond.vercel.app" target="_blank" rel="noopener">
           <h3>Controle Financeiro</h3>
           <p>Entradas e saídas com saldo conferido ao centavo, por empresa. Java 21 e Next.js.</p>
-          <div class="panel panel--flush"><img class="frame__img" src="assets/projetos/controle-gastos.jpg" alt="Tela de login do sistema de controle financeiro" width="600" height="375" loading="lazy" data-source="client" data-subject="Controle Financeiro"></div>
+          <div class="panel panel--flush"><img class="frame__img" src="/assets/projetos/controle-gastos.jpg" alt="Tela de login do sistema de controle financeiro" width="600" height="375" loading="lazy" data-source="client" data-subject="Controle Financeiro"></div>
         </a>
         <a class="card card--row span-4" href="https://testflow-app-seven.vercel.app" target="_blank" rel="noopener">
           <h3>TaskFlow</h3>
           <p>Tarefas de produção e manutenção para a fábrica, com painel em gráficos. Angular 19.</p>
-          <div class="panel panel--flush"><img class="frame__img" src="assets/projetos/testflow-print-homePage.jpg" alt="Página inicial do TaskFlow, gerenciador de tarefas de produção" width="600" height="235" loading="lazy" data-source="client" data-subject="TaskFlow"></div>
+          <div class="panel panel--flush"><img class="frame__img" src="/assets/projetos/testflow-print-homePage.jpg" alt="Página inicial do TaskFlow, gerenciador de tarefas de produção" width="600" height="235" loading="lazy" data-source="client" data-subject="TaskFlow"></div>
         </a>
       </div>
     </div>
@@ -226,17 +229,17 @@
         <a class="card card--row span-4" href="https://cardapio-web-six.vercel.app" target="_blank" rel="noopener">
           <h3>Cardápio Web</h3>
           <p>Cardápio digital e pedidos de pizzaria com carrinho e painel do lojista. Angular e Firebase.</p>
-          <div class="panel panel--flush"><img class="frame__img" src="assets/projetos/cardapio-web.jpg" alt="Cardápio digital da Casa das Pizzas com botão de pedido" width="600" height="375" loading="lazy" data-source="client" data-subject="Cardápio Web"></div>
+          <div class="panel panel--flush"><img class="frame__img" src="/assets/projetos/cardapio-web.jpg" alt="Cardápio digital da Casa das Pizzas com botão de pedido" width="600" height="375" loading="lazy" data-source="client" data-subject="Cardápio Web"></div>
         </a>
         <a class="card card--row span-4" href="https://github.com/MDProgramado/agente_ia_whatsapp" target="_blank" rel="noopener">
           <h3>Agente de IA no WhatsApp</h3>
           <p>Automação de conversas de prospecção com fila e gate de envio. Node, Baileys e Postgres.</p>
-          <div class="panel panel--flush"><img class="frame__img" src="assets/projetos/agente-ia-whatsapp.jpg" alt="Repositório do agente de IA no WhatsApp no GitHub" width="600" height="375" loading="lazy" data-source="client" data-subject="Agente de IA no WhatsApp"></div>
+          <div class="panel panel--flush"><img class="frame__img" src="/assets/projetos/agente-ia-whatsapp.jpg" alt="Repositório do agente de IA no WhatsApp no GitHub" width="600" height="375" loading="lazy" data-source="client" data-subject="Agente de IA no WhatsApp"></div>
         </a>
         <a class="card card--row span-4" href="https://github.com/MDProgramado/radar_ev" target="_blank" rel="noopener">
           <h3>Radar +EV</h3>
           <p>Apostas com valor esperado positivo em escanteios e cartões, com alertas no Telegram. Python.</p>
-          <div class="panel panel--flush"><img class="frame__img" src="assets/projetos/radar-ev.jpg" alt="Repositório do Radar +EV no GitHub" width="600" height="375" loading="lazy" data-source="client" data-subject="Radar +EV"></div>
+          <div class="panel panel--flush"><img class="frame__img" src="/assets/projetos/radar-ev.jpg" alt="Repositório do Radar +EV no GitHub" width="600" height="375" loading="lazy" data-source="client" data-subject="Radar +EV"></div>
         </a>
       </div>
     </div>
@@ -251,17 +254,17 @@
           <li class="mo-pc__step">
             <h3>Modelo o domínio primeiro</h3>
             <p>As regras de negócio ficam no core, separadas de banco e interface. No ObraFlow isso virou arquitetura hexagonal.</p>
-            <figure class="mo-pc__visual"><img src="assets/projetos/obraflow-tela-alcadas-regras-640.jpg" alt="Tela de regras de alçada do ObraFlow" loading="lazy" width="1366" height="900"></figure>
+            <figure class="mo-pc__visual"><img src="/assets/projetos/obraflow-tela-alcadas-regras-640.jpg" alt="Tela de regras de alçada do ObraFlow" loading="lazy" width="1366" height="900"></figure>
           </li>
           <li class="mo-pc__step">
             <h3>Ligo API e interface</h3>
             <p>Contrato em TypeScript entre Spring Boot e Next.js ou Angular, com validação dos dois lados.</p>
-            <figure class="mo-pc__visual"><img src="assets/projetos/obraflow-tela-pedido-novo-640.jpg" alt="Formulário de novo pedido do ObraFlow" loading="lazy" width="1451" height="1124"></figure>
+            <figure class="mo-pc__visual"><img src="/assets/projetos/obraflow-tela-pedido-novo-640.jpg" alt="Formulário de novo pedido do ObraFlow" loading="lazy" width="1451" height="1124"></figure>
           </li>
           <li class="mo-pc__step">
             <h3>Entrego testado e na nuvem</h3>
             <p>Testes automatizados rodam antes do deploy; o aplicativo sobe na Vercel e no Render.</p>
-            <figure class="mo-pc__visual"><img src="assets/projetos/obraflow-tela-mobile-lista-640.jpg" alt="Lista de pedidos do ObraFlow em um celular" loading="lazy" width="1170" height="1992"></figure>
+            <figure class="mo-pc__visual"><img src="/assets/projetos/obraflow-tela-mobile-lista-640.jpg" alt="Lista de pedidos do ObraFlow em um celular" loading="lazy" width="1170" height="1992"></figure>
           </li>
         </ol>
       </div>
@@ -285,7 +288,7 @@
         <p style="margin-top: var(--s-5)"><a class="link" href="https://github.com/MDProgramado" target="_blank" rel="noopener">Ver meu GitHub</a></p>
       </div>
       <div class="frame frame--split frame--photo sobre-shot span-6 start-7">
-        <img class="frame__img" src="assets/foto-de-perfil.jpg" alt="Maicon Douglas" width="700" height="700" loading="lazy" data-source="client" data-subject="retrato de Maicon Douglas">
+        <img class="frame__img" src="/assets/foto-de-perfil.jpg" alt="Maicon Douglas" width="700" height="700" loading="lazy" data-source="client" data-subject="retrato de Maicon Douglas">
       </div>
     </div>
   </section>
@@ -332,16 +335,17 @@
       <div class="footer__legal">
         <span>&copy; 2026 Maicon Douglas</span>
         <div class="socials">
-          <a href="https://github.com/MDProgramado" target="_blank" rel="noopener" aria-label="GitHub"><img class="ic ic-20" src="assets/icons/github.svg" alt="" width="20" height="20" loading="lazy"></a>
-          <a href="https://www.linkedin.com/in/maicon-douglas-1a4718351/" target="_blank" rel="noopener" aria-label="LinkedIn"><img class="ic ic-20" src="assets/icons/linkedin.svg" alt="" width="20" height="20" loading="lazy"></a>
+          <a href="https://github.com/MDProgramado" target="_blank" rel="noopener" aria-label="GitHub"><img class="ic ic-20" src="/assets/icons/github.svg" alt="" width="20" height="20" loading="lazy"></a>
+          <a href="https://www.linkedin.com/in/maicon-douglas-1a4718351/" target="_blank" rel="noopener" aria-label="LinkedIn"><img class="ic ic-20" src="/assets/icons/linkedin.svg" alt="" width="20" height="20" loading="lazy"></a>
         </div>
       </div>
     </div>
   </div>
 </footer>
 
-<script type="module" src="assets/system.js"></script>
-<script type="module" src="assets/motion/motion.js"></script>
-<script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="/src/main.js"></script>
+<script type="module" src="/assets/system.js"></script>
+<script type="module" src="/assets/motion/motion.js"></script>
+<script type="module" src="/assets/layout/layout.js"></script>
 </body>
 </html>

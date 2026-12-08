@@ -1,0 +1,9 @@
+/* Cores da marca. A Fase 1 completa com tipografia, espaço, raios e sombras. */
+:root {
+  --color-bg: #0a0d14;
+  --color-surface: #131824;
+  --color-ink: #e9edf3;
+  --color-muted: #8891a1;
+  --color-accent: #5ab9fc;
+  --color-accent-ink: #0a0d14;
+}
