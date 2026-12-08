@@ -1,6 +1,8 @@
 import { Vector3 } from 'three';
+import { t } from '../i18n/lang.js';
 
-const LAYERS = ['Domínio', 'APIs', 'Dados', 'IA', 'Entrega'];
+const LAYERS = t(['Domínio', 'APIs', 'Dados', 'IA', 'Entrega'], ['Domain', 'APIs', 'Data', 'AI', 'Delivery']);
+const PORT_NAMES = t({}, { IA: 'AI', Fila: 'Queue', Banco: 'Database' }); // o nome interno da porta segue em português
 const v = new Vector3();
 
 // Rótulos em HTML sobre o canvas. Decorativos: os mesmos nomes estão no texto.
@@ -15,7 +17,7 @@ export function createLabels(ports) {
     box.append(el);
     return el;
   };
-  const portEls = ports.map((p) => make('gl-port', p.name));
+  const portEls = ports.map((p) => make('gl-port', PORT_NAMES[p.name] ?? p.name));
   const layerEls = LAYERS.map((name, i) => make('gl-layer', `<b>${i + 1}</b>${name}`));
   document.body.append(box);
 

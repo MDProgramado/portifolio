@@ -14,6 +14,7 @@ import { initMenu } from './ui/menu.js';
 import { initCaseDialogs } from './ui/case-dialog.js';
 import { initCopyEmail } from './ui/copy-email.js';
 import { initFilter } from './ui/filter.js';
+import { initTerminal } from './ui/terminal-key.js';
 import { initVideos } from './ui/video.js';
 
 initMenu();
@@ -21,6 +22,7 @@ initCaseDialogs();
 initCopyEmail();
 initFilter();
 initVideos();
+initTerminal();
 
 // numa tarefa à parte, para a primeira pintura não esperar
 requestAnimationFrame(() => setTimeout(initMotion));

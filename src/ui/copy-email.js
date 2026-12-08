@@ -1,3 +1,5 @@
+import { t } from '../i18n/lang.js';
+
 export function initCopyEmail() {
   const button = document.querySelector('[data-copy]');
   const label = button.querySelector('[data-label]');
@@ -15,9 +17,9 @@ export function initCopyEmail() {
       location.href = `mailto:${email}`;
       return;
     }
-    label.textContent = 'Copiado';
+    label.textContent = t('Copiado', 'Copied');
     icon.setAttribute('href', '/icons.svg#check');
-    status.textContent = `E-mail ${email} copiado`;
+    status.textContent = t(`E-mail ${email} copiado`, `Email ${email} copied`);
     timer = setTimeout(() => {
       label.textContent = email;
       icon.setAttribute('href', '/icons.svg#copy');

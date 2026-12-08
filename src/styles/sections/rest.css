@@ -48,4 +48,6 @@
 .copy { min-height: 64px; padding-inline: 30px; font-size: var(--fs-lg); overflow-wrap: anywhere; }
 .contact__links { display: flex; flex-wrap: wrap; gap: 0 var(--s-5); }
 .foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-4); padding-block: var(--s-5); border-top: 1px solid var(--line); color: var(--muted); font-size: var(--fs-sm); }
+kbd { padding: 2px 7px; border: 1px solid var(--line); border-radius: 6px; font: 400 0.75rem/1.4 var(--mono); color: var(--muted); }
+@media (hover: none) { kbd { display: none; } }
 @media (max-width: 479px) { .copy { width: 100%; padding-inline: 16px; font-size: var(--fs-md); } }

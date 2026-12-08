@@ -2,6 +2,7 @@ import { gsap } from 'gsap';
 import { Flip } from 'gsap/Flip';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { motionOn } from '../motion/preference.js';
+import { t } from '../i18n/lang.js';
 import { EASE } from '../motion/tokens.js';
 
 export function initFilter() {
@@ -39,7 +40,7 @@ export function initFilter() {
       } else apply(filter);
 
       const shown = cards.filter((c) => filter === 'todos' || c.dataset.stack === filter).length;
-      status.textContent = `${shown} ${shown === 1 ? 'projeto' : 'projetos'}`;
+      status.textContent = `${shown} ${shown === 1 ? t('projeto', 'project') : t('projetos', 'projects')}`;
     });
   }
 }

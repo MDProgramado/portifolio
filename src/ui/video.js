@@ -1,3 +1,5 @@
+import { t } from '../i18n/lang.js';
+
 // Vídeos só baixam e tocam quando a pessoa pede.
 export function initVideos() {
   for (const reel of document.querySelectorAll('.reel')) {
@@ -11,7 +13,7 @@ export function initVideos() {
       else video.pause();
     });
     const sync = () => {
-      label.textContent = video.paused ? 'Assistir' : 'Pausar';
+      label.textContent = video.paused ? t('Assistir', 'Watch') : t('Pausar', 'Pause');
       icon.setAttribute('href', `/icons.svg#${video.paused ? 'play' : 'pause'}`);
     };
     video.addEventListener('play', sync);
