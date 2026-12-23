@@ -218,8 +218,9 @@
             </ul>
             <ul class="chips" aria-label="Tecnologias"><li>Python 3.12</li><li>FastAPI</li><li>SQLAlchemy</li><li>MCP</li><li>Docker</li><li>GitHub Actions</li></ul>
             <div class="case__proof">
-              <p><strong>750 testes</strong> em pytest, rodando a cada push</p>
-              <p><strong>Servidor MCP</strong> com 6 ferramentas auditadas</p>
+              <p><strong>Em uso em 7 grupos</strong> do WhatsApp, com cerca de 210 membros cada</p>
+              <p><strong>1.236 testes</strong> em pytest, rodando a cada push</p>
+              <p><strong>Servidor MCP</strong> com 8 ferramentas auditadas</p>
             </div>
             <div class="case__links">
               <button class="btn btn--secondary btn--sm" type="button" data-dialog="d-marketing" aria-haspopup="dialog">Detalhes<span class="sr-only"> do Agente de Marketing com IA</span></button>
@@ -242,6 +243,7 @@
             </ul>
             <ul class="chips" aria-label="Tecnologias"><li>Java 21</li><li>Spring Boot 4</li><li>Spring AI</li><li>pgvector</li><li>Next.js 16</li><li>WhatsApp API</li></ul>
             <div class="case__proof">
+              <p><strong>Em uso por 4 pessoas</strong>, com 6 extratos em PDF processados</p>
               <p><strong>743 testes</strong> na API e 155 no front-end</p>
               <p><strong>95% de acerto</strong> da IA em uma avaliação de 40 casos</p>
             </div>
@@ -305,12 +307,13 @@
             </ul>
             <ul class="chips" aria-label="Tecnologias"><li>TypeScript</li><li>Node.js</li><li>PostgreSQL</li><li>Drizzle</li><li>AI SDK</li><li>Baileys</li></ul>
             <div class="case__proof">
-              <p><strong>Mais de 430 testes</strong> com Vitest</p>
-              <p><strong>15 decisões de arquitetura</strong> registradas em ADRs</p>
+              <p><strong>606 testes</strong> com Vitest</p>
+              <p><strong>18 decisões de arquitetura</strong> registradas em ADRs</p>
             </div>
             <div class="case__links">
               <button class="btn btn--secondary btn--sm" type="button" data-dialog="d-whatsapp" aria-haspopup="dialog">Detalhes<span class="sr-only"> do Agente de IA no WhatsApp</span></button>
               <a class="link" href="https://github.com/MDProgramado/agente_ia_whatsapp" target="_blank" rel="noopener"><span>Código</span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a>
+              <span class="case__note">Protótipo, ainda não usado com contatos reais</span>
             </div>
           </div>
           <div class="case__visual"><svg class="diagram" viewBox="0 0 540 416" role="img" aria-label="Arquitetura: a mensagem chega pelo WhatsApp, passa pelo Baileys e o LLM escreve um rascunho; um filtro de 15 regras decide entre chamar uma pessoa ou mandar para a fila no Postgres, de onde um único ponto envia a resposta."><defs><marker id="dg-arrow-2" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path class="dg-head" d="M1 1 7 4 1 7"/></marker></defs>
@@ -372,7 +375,6 @@
           <h3>Pizzaria Server</h3>
           <p>Domínio de pedidos, receitas e estoque em Java multi-módulo. Em construção.</p>
           <ul class="chips" aria-label="Tecnologias"><li>Java</li><li>Maven</li></ul>
-          <div class="card__links"><a class="link" href="https://github.com/MDProgramado/pizzaria-server" target="_blank" rel="noopener"><span>Código<span class="sr-only"> do Pizzaria Server</span></span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a></div>
         </li>
         <li class="card" data-stack="typescript">
           <h3>TaskFlow</h3>
@@ -384,18 +386,18 @@
           <h3>App de Relatórios</h3>
           <p>Monta relatórios fotográficos em Excel e PowerPoint a partir das imagens enviadas.</p>
           <ul class="chips" aria-label="Tecnologias"><li>Python</li><li>Flask</li></ul>
-          <div class="card__links"><a class="link" href="https://github.com/MDProgramado/relatorio_app" target="_blank" rel="noopener"><span>Código<span class="sr-only"> do App de Relatórios</span></span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a></div>
         </li>
         <li class="card" data-stack="typescript">
           <h3>Cardápio Web</h3>
           <p>Cardápio digital de pizzaria com carrinho, pedidos e login. Feito em equipe.</p>
           <ul class="chips" aria-label="Tecnologias"><li>Angular 19</li><li>Firebase</li></ul>
-          <div class="card__links"><a class="link" href="https://cardapio-web-six.vercel.app" target="_blank" rel="noopener"><span>Ver no ar<span class="sr-only">: Cardápio Web</span></span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a><a class="link" href="https://github.com/MDProgramado/cardapio_web" target="_blank" rel="noopener"><span>Código<span class="sr-only"> do Cardápio Web</span></span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a></div>
+          <div class="card__links"><a class="link" href="https://cardapio-web-six.vercel.app" target="_blank" rel="noopener"><span>Ver no ar<span class="sr-only">: Cardápio Web</span></span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a></div>
         </li>
         <li class="card" data-stack="python">
           <h3>Gerador de Certificados</h3>
-          <p>Lê a planilha de um evento e gera um PDF por participante, com editor visual do modelo.</p>
+          <p>Lê a planilha de um evento, gera um PDF por participante e envia por e-mail. Em 50 certificados reais, o trabalho caiu de cerca de 10 horas para cerca de 5 minutos.</p>
           <ul class="chips" aria-label="Tecnologias"><li>Python</li><li>Tkinter</li></ul>
+          <div class="card__links"><a class="link" href="https://github.com/MDProgramado/automacao_certificado" target="_blank" rel="noopener"><span>Código<span class="sr-only"> do Gerador de Certificados</span></span><svg class="i" aria-hidden="true"><use href="/icons.svg#out"/></svg></a></div>
         </li>
       </ul>
     </div>
@@ -585,7 +587,7 @@
 <dialog class="sheet" id="d-whatsapp" aria-labelledby="d-whatsapp-h">
   <div class="sheet__top"><h2 id="d-whatsapp-h">Agente de IA no WhatsApp</h2><button class="icon-btn" type="button" data-close aria-label="Fechar"><svg class="i" aria-hidden="true"><use href="/icons.svg#close"/></svg></button></div>
   <div class="sheet__body">
-    <section><h3>Contexto</h3><p>Um assistente de prospecção que conversa com empresas, qualifica o interesse e faz até quatro contatos em horário comercial. Quando o cliente pede preço ou reunião, ele se cala e chama uma pessoa.</p></section>
+    <section><h3>Contexto</h3><p>Protótipo de um assistente de prospecção que conversa com empresas, qualifica o interesse e faz até quatro contatos em horário comercial. Quando o cliente pede preço ou reunião, ele se cala e chama uma pessoa. Ainda não foi usado com contatos reais.</p></section>
     <section><h3>Decisões técnicas</h3><ul>
       <li><strong>A IA só escreve rascunho.</strong> O texto volta em formato validado, e o código decide se pode sair.</li>
       <li><strong>Fila no Postgres, sem Redis.</strong> Com <span translate="no">SKIP LOCKED</span>, duas instâncias nunca pegam a mesma mensagem, e há um serviço a menos para manter.</li>
